@@ -4,9 +4,9 @@
 
 ## 自动运行
 
-- 每天北京时间 14:00（UTC 06:00）由 GitHub Actions 自动采集、分析并更新数据。
+- 每天北京时间 06:00（UTC 22:00，莫斯科 01:00）由 GitHub Actions 自动采集、分析并更新数据。
 - 也可在仓库 Actions 页面手动点击 **Run workflow**，选择 `demo` 或 `full`。
-- 定时任务配置在 `.github/workflows/monitor.yml`，cron 表达式为 `0 6 * * *`。
+- 定时任务配置在 `.github/workflows/monitor.yml`，cron 表达式为 `0 22 * * *`。
 
 ## GitHub Pages
 

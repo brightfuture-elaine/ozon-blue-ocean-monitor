@@ -49,7 +49,7 @@ git push -u origin main
 
 ### 自动运行时间
 
-- 每天北京时间14:00（莫斯科时间09:00）自动运行
+- 每天北京时间06:00（莫斯科时间01:00，UTC 22:00）自动运行
 - 也可手动触发（仓库 → Actions → Run workflow）
 - 如需修改时间，编辑 `.github/workflows/monitor.yml` 中的 cron 表达式
 
