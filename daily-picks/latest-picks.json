@@ -1,12 +1,7 @@
 {
   "date": "2026-12-08",
-<<<<<<< HEAD
-  "updated": "2026-12-08T04:49:34",
-  "data_source": "每日监控数据自动生成；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
-=======
-  "updated": "2026-12-08T12:56:06",
+  "updated": "2026-12-08T04:59:03",
   "data_source": "建议价优先取公开Ozon热销价格带中位数；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
   "market_context": {
     "ozon_overview": "监控 40 个品类，均分 8.24，强烈推荐 35 个",
     "current_season": "冬季旺季",
@@ -49,11 +44,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 高增长",
       "keyword_ru": "автоматическая кормушка для кошек",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon Analytics：自动喂食器800–1500₽转化率最佳。扣除采购/物流/佣金后估算净利 17.0 元（19.8%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%80%D0%BC%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -64,19 +55,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "猫喂食器",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "800–1500₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://www.10100.com/encyclopedia/explain/66509146",
@@ -93,7 +71,6 @@
         "net_profit_cny": 17.0,
         "net_margin": 19.8,
         "profit_estimate": "中（净利 19.8%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -106,11 +83,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 高增长",
       "keyword_ru": "автокормушка для собак малых пород",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon Analytics：自动喂食器800–1500₽转化率最佳。扣除采购/物流/佣金后估算净利 17.0 元（19.8%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D0%B2%D1%82%D0%BE%D0%BA%D0%BE%D1%80%D0%BC%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%20%D0%BC%D0%B0%D0%BB%D1%8B%D1%85%20%D0%BF%D0%BE%D1%80%D0%BE%D0%B4&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -121,19 +94,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "小型犬喂食器",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "800–1500₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://www.10100.com/encyclopedia/explain/66509146",
@@ -150,7 +110,6 @@
         "net_profit_cny": 17.0,
         "net_margin": 19.8,
         "profit_estimate": "中（净利 19.8%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -163,11 +122,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 智能宠物增217%",
       "keyword_ru": "поилка для кошек автоматическая",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon：宠物用品600–1200₽动销率最高。扣除采购/物流/佣金后估算净利 -9.0 元（-13.2%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BF%D0%BE%D0%B8%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -178,19 +133,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "猫饮水机",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "600–1200₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://m.10100.com/encyclopedia/explain/68092342",
@@ -207,7 +149,6 @@
         "net_profit_cny": -9.0,
         "net_margin": -13.2,
         "profit_estimate": "亏损（估算 -9.0 元）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -220,11 +161,7 @@
       "sub_category": "蓝海 · 复购率高 · 轻小件 · 低退货",
       "keyword_ru": "игрушка для кошек интерактивная",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon：宠物用品600–1200₽动销率最高。扣除采购/物流/佣金后估算净利 26.0 元（38.2%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -235,19 +172,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "互动类",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "600–1200₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://m.10100.com/encyclopedia/explain/68092342",
@@ -264,7 +188,6 @@
         "net_profit_cny": 26.0,
         "net_margin": 38.2,
         "profit_estimate": "高（净利 38.2%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -277,11 +200,7 @@
       "sub_category": "蓝海 · 全年刚需 · 轻小件 · 高复购",
       "keyword_ru": "контейнеры для специй",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon Seller Analytics：玻璃调味瓶299–599₽转化率1.8倍。扣除采购/物流/佣金后估算净利 -4.2 元（-12.4%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -292,19 +211,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "调料瓶/罐",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "299–599₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://www.10100.com/encyclopedia/6/75554096",
@@ -321,7 +227,6 @@
         "net_profit_cny": -4.2,
         "net_margin": -12.4,
         "profit_estimate": "亏损（估算 -4.2 元）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -334,11 +239,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 烧烤季热销",
       "keyword_ru": "термометр для мяса электронный",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -51.3 元（-45.8%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon选品指南：平台销量集中800–3000₽。扣除采购/物流/佣金后估算净利 34.5 元（40.1%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%82%D0%B5%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D1%82%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%8F%D1%81%D0%B0%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -349,19 +250,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "食物温度计",
-        "search_url": "",
-        "price_range_cny": "¥38–225",
-        "suggested_ozon_price": "1500₽",
-        "suggested_ozon_price_cny": "¥112",
-        "purchase_cost_cny": 131.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 12.3,
-        "net_profit_cny": -51.3,
-        "net_margin": -45.8,
-        "profit_estimate": "亏损（估算 -51.3 元）",
-=======
         "hot_price_range_rub": "800–1500₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://www.10100.com/encyclopedia/5/68075851",
@@ -378,7 +266,6 @@
         "net_profit_cny": 34.5,
         "net_margin": 40.1,
         "profit_estimate": "高（净利 40.1%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -391,11 +278,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 智能家居延伸",
       "keyword_ru": "дозатор для мыла автоматический",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：IndexBox：中国产自动皂液器1200–2500₽。扣除采购/物流/佣金后估算净利 74.2 元（53.4%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B4%D0%BE%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%8B%D0%BB%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -406,19 +289,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "自动皂液器",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "1200–2500₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://www.indexbox.io/store/russia-kw-soap-dispenser-840-market-analysis-forecast-size-trends-and-insights",
@@ -435,7 +305,6 @@
         "net_profit_cny": 74.2,
         "net_margin": 53.4,
         "profit_estimate": "高（净利 53.4%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -448,11 +317,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 高增长",
       "keyword_ru": "держатель для телефона в авто с зарядкой",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon本土店TOP10手机支架客单价599–899₽。扣除采购/物流/佣金后估算净利 15.3 元（27.3%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B4%D0%BB%D1%8F%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%20%D0%B2%20%D0%B0%D0%B2%D1%82%D0%BE%20%D1%81%20%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BA%D0%BE%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -463,19 +328,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "无线充电手机支架",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "599–899₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://www.10100.com/encyclopedia/explain/66498875",
@@ -492,7 +344,6 @@
         "net_profit_cny": 15.3,
         "net_margin": 27.3,
         "profit_estimate": "中（净利 27.3%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -505,11 +356,7 @@
       "sub_category": "蓝海 · 旺季10-2月 · 轻小件 · 需提前备货",
       "keyword_ru": "автоодеяло с подогревом",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：10100：智能APP电热毯售价3500–5000₽。扣除采购/物流/佣金后估算净利 214.4 元（67.2%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D0%B2%D1%82%D0%BE%D0%BE%D0%B4%D0%B5%D1%8F%D0%BB%D0%BE%20%D1%81%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B3%D1%80%D0%B5%D0%B2%D0%BE%D0%BC&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -520,19 +367,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "加热毯",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "3500–5000₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://applet.10100.com/article/127251631",
@@ -549,7 +383,6 @@
         "net_profit_cny": 214.4,
         "net_margin": 67.2,
         "profit_estimate": "高（净利 67.2%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -562,11 +395,7 @@
       "sub_category": "蓝海 · 全年品 · 轻小件 · 供给缺口>45%",
       "keyword_ru": "умный браслет фитнес",
       "priority": "S 级 · 优先验证",
-<<<<<<< HEAD
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；扣除采购/物流/佣金后估算净利 -38.2 元（-100.5%）。",
-=======
       "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。；定价依据：Ozon 3C客单价中位数1850₽。扣除采购/物流/佣金后估算净利 27.3 元（22.8%）。",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
       "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%83%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%80%D0%B0%D1%81%D0%BB%D0%B5%D1%82%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
@@ -577,19 +406,6 @@
       },
       "sourcing": {
         "platform": "1688",
-<<<<<<< HEAD
-        "search_keyword": "健身手环",
-        "search_url": "",
-        "price_range_cny": "¥15–90",
-        "suggested_ozon_price": "500₽",
-        "suggested_ozon_price_cny": "¥38",
-        "purchase_cost_cny": 52.5,
-        "logistics_cost_cny": 19.5,
-        "commission_cny": 4.2,
-        "net_profit_cny": -38.2,
-        "net_margin": -100.5,
-        "profit_estimate": "亏损（估算 -38.2 元）",
-=======
         "hot_price_range_rub": "1200–2000₽",
         "price_basis": "公开热销价格带",
         "price_source_url": "https://m.10100.com/encyclopedia/explain/68092342",
@@ -606,7 +422,6 @@
         "net_profit_cny": 27.3,
         "net_margin": 22.8,
         "profit_estimate": "中（净利 22.8%）",
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
         "backup_platform": "拼多多",
@@ -638,47 +453,27 @@
     {
       "priority": "high",
       "action": "验证「宠物智能-猫喂食器」：查 Ozon 前 20 名评论与价格带",
-<<<<<<< HEAD
-      "detail": "参考采购价 ¥15–90，建议售价 500₽"
-=======
       "detail": "参考采购价 ¥60–112，建议售价 1150₽"
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
     },
     {
       "priority": "high",
       "action": "验证「宠物智能-小型犬喂食器」：查 Ozon 前 20 名评论与价格带",
-<<<<<<< HEAD
-      "detail": "参考采购价 ¥15–90，建议售价 500₽"
-=======
       "detail": "参考采购价 ¥60–112，建议售价 1150₽"
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
     },
     {
       "priority": "high",
       "action": "验证「宠物智能-猫饮水机」：查 Ozon 前 20 名评论与价格带",
-<<<<<<< HEAD
-      "detail": "参考采购价 ¥15–90，建议售价 500₽"
-=======
       "detail": "参考采购价 ¥45–90，建议售价 900₽"
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
     },
     {
       "priority": "mid",
       "action": "验证「宠物玩具-互动类」：查 Ozon 前 20 名评论与价格带",
-<<<<<<< HEAD
-      "detail": "参考采购价 ¥15–90，建议售价 500₽"
-=======
       "detail": "参考采购价 ¥45–90，建议售价 900₽"
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
     },
     {
       "priority": "mid",
       "action": "验证「厨房工具-调料瓶/罐」：查 Ozon 前 20 名评论与价格带",
-<<<<<<< HEAD
-      "detail": "参考采购价 ¥15–90，建议售价 500₽"
-=======
       "detail": "参考采购价 ¥22–45，建议售价 449₽"
->>>>>>> 3db25cf (建议价改用公开Ozon热销价格带，采购成本独立估算)
     }
   ],
   "upcoming_alerts": [
