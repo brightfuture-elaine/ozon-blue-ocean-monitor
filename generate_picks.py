@@ -12,13 +12,16 @@ OUTPUT_FILES = [
     PROJECT_ROOT / "dashboard" / "daily-picks.json",
     PROJECT_ROOT / "daily-picks" / "latest-picks.json",
 ]
-RUB_TO_CNY = 0.075
+# 汇率：官方中间价 100 CNY ≈ 12488 RUB，即 1 RUB ≈ 0.0801 CNY
+# 旧值 0.075 偏低约 7%，会把所有人民币金额算小
+RUB_TO_CNY = 0.0801
 LOGISTICS_CNY_PER_KG = 45
 LOGISTICS_HANDLING_CNY = 6
 
 PRICE_BENCHMARKS = {
-    "宠物智能-猫喂食器": (800, 1500, "https://www.10100.com/encyclopedia/explain/66509146", "Ozon Analytics：自动喂食器800–1500₽转化率最佳"),
-    "宠物智能-小型犬喂食器": (800, 1500, "https://www.10100.com/encyclopedia/explain/66509146", "Ozon Analytics：自动喂食器800–1500₽转化率最佳"),
+    # 品类名为「智能」款，价格按智能/Wi-Fi 喂食器取，不再套用普通自动款 800–1500₽
+    "宠物智能-猫喂食器": (2800, 4500, "https://applet.10100.com/article/127251631", "智能/Wi-Fi猫喂食器热销2800–4500₽，均价约3200₽"),
+    "宠物智能-小型犬喂食器": (2800, 4500, "https://applet.10100.com/article/127251631", "智能/Wi-Fi宠物喂食器热销2800–4500₽，均价约3200₽"),
     "宠物智能-猫饮水机": (600, 1200, "https://m.10100.com/encyclopedia/explain/68092342", "Ozon：宠物用品600–1200₽动销率最高"),
     "宠物玩具-互动类": (600, 1200, "https://m.10100.com/encyclopedia/explain/68092342", "Ozon：宠物用品600–1200₽动销率最高"),
     "厨房工具-调料瓶/罐": (299, 599, "https://www.10100.com/encyclopedia/6/75554096", "Ozon Seller Analytics：玻璃调味瓶299–599₽转化率1.8倍"),
@@ -30,8 +33,8 @@ PRICE_BENCHMARKS = {
 }
 
 PURCHASE_COST_BENCHMARKS = {
-    "宠物智能-猫喂食器": (30, 50, "https://applet.10100.com/article/127251631", "小型自动喂食器成本30–50元"),
-    "宠物智能-小型犬喂食器": (30, 50, "https://applet.10100.com/article/127251631", "小型自动喂食器成本30–50元"),
+    "宠物智能-猫喂食器": (105, 180, "https://applet.10100.com/article/127251631", "智能/Wi-Fi喂食器采购约105–180元（高端带摄像头款180元）"),
+    "宠物智能-小型犬喂食器": (105, 180, "https://applet.10100.com/article/127251631", "智能/Wi-Fi喂食器采购约105–180元（高端带摄像头款180元）"),
     "宠物智能-猫饮水机": (40, 60, "https://applet.10100.com/article/127251631", "宠物小家电成本区间估算"),
     "宠物玩具-互动类": (10, 20, "https://applet.10100.com/article/127251631", "宠物护理小物成本10–20元"),
     "厨房工具-调料瓶/罐": (10, 20, "https://www.10100.com/encyclopedia/6/75554096", "玻璃调味瓶套装成本估算"),
@@ -87,7 +90,7 @@ def build_picks(data, now):
     output = {
         "date": now.strftime("%Y-%m-%d"),
         "updated": now.isoformat(timespec="seconds"),
-        "data_source": "建议价优先取公开Ozon热销价格带中位数；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
+        "data_source": "建议价取公开Ozon热销价格带中位数(汇率1₽≈0.0801元)；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
         "market_context": {
             "ozon_overview": (
                 f"监控 {summary.get('total_categories', len(ranking))} 个品类，"

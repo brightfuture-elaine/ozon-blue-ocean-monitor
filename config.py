@@ -19,14 +19,14 @@ MONITOR_KEYWORDS = [
 
     # 🔥 第一梯队 — 强烈推荐
     {
-        "keyword_ru": "автоматическая кормушка для кошек",
-        "keyword_en": "automatic cat feeder",
+        "keyword_ru": "умная кормушка для кошек",
+        "keyword_en": "smart cat feeder",
         "category": "宠物智能-猫喂食器",
         "tags": ["蓝海", "全年品", "轻小件", "高增长"],
     },
     {
-        "keyword_ru": "автокормушка для собак малых пород",
-        "keyword_en": "small dog automatic feeder",
+        "keyword_ru": "умная кормушка для маленьких собак",
+        "keyword_en": "smart small dog feeder",
         "category": "宠物智能-小型犬喂食器",
         "tags": ["蓝海", "全年品", "轻小件", "高增长"],
     },

@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-08T04:59:02.967830",
+  "timestamp": "2026-12-08T14:32:11.242552",
   "ranking": [
     {
       "category": "宠物智能-猫喂食器",
-      "keyword_ru": "автоматическая кормушка для кошек",
-      "keyword_en": "automatic cat feeder",
+      "keyword_ru": "умная кормушка для кошек",
+      "keyword_en": "smart cat feeder",
       "tags": [
         "蓝海",
         "全年品",
@@ -59,8 +59,8 @@
     },
     {
       "category": "宠物智能-小型犬喂食器",
-      "keyword_ru": "автокормушка для собак малых пород",
-      "keyword_en": "small dog automatic feeder",
+      "keyword_ru": "умная кормушка для маленьких собак",
+      "keyword_en": "smart small dog feeder",
       "tags": [
         "蓝海",
         "全年品",
@@ -2242,253 +2242,7 @@
       }
     }
   ],
-  "alerts": [
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "宠物智能-猫喂食器",
-      "message": "「宠物智能-猫喂食器」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "宠物智能-小型犬喂食器",
-      "message": "「宠物智能-小型犬喂食器」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "宠物智能-猫饮水机",
-      "message": "「宠物智能-猫饮水机」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "宠物玩具-互动类",
-      "message": "「宠物玩具-互动类」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "厨房工具-调料瓶/罐",
-      "message": "「厨房工具-调料瓶/罐」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "厨房工具-食物温度计",
-      "message": "「厨房工具-食物温度计」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "家居智能-自动皂液器",
-      "message": "「家居智能-自动皂液器」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "车载配件-无线充电手机支架",
-      "message": "「车载配件-无线充电手机支架」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "车载冬季-加热毯",
-      "message": "「车载冬季-加热毯」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "智能穿戴-健身手环",
-      "message": "「智能穿戴-健身手环」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "智能穿戴-儿童定位手表",
-      "message": "「智能穿戴-儿童定位手表」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "园艺工具-修剪剪刀",
-      "message": "「园艺工具-修剪剪刀」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "园艺工具-迷你套装",
-      "message": "「园艺工具-迷你套装」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "园艺智能-植物生长灯",
-      "message": "「园艺智能-植物生长灯」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "益智玩具-磁力片",
-      "message": "「益智玩具-磁力片」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "教育用品-书法套装",
-      "message": "「教育用品-书法套装」蓝海评分11分，强烈推荐入场！",
-      "score": 11,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "宠物清洁-猫砂盆支架",
-      "message": "「宠物清洁-猫砂盆支架」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "宠物清洁-除毛工具",
-      "message": "「宠物清洁-除毛工具」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "家居收纳-冰箱收纳盒",
-      "message": "「家居收纳-冰箱收纳盒」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "厨房收纳-迷你沥水架",
-      "message": "「厨房收纳-迷你沥水架」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "厨房工具-多功能切菜器",
-      "message": "「厨房工具-多功能切菜器」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "车载用品-木质香薰",
-      "message": "「车载用品-木质香薰」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "车载夏季-冰丝方向盘套",
-      "message": "「车载夏季-冰丝方向盘套」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "智能穿戴-健康智能戒指",
-      "message": "「智能穿戴-健康智能戒指」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "园艺装饰-太阳能户外灯",
-      "message": "「园艺装饰-太阳能户外灯」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "户外休闲-便携吊床",
-      "message": "「户外休闲-便携吊床」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "益智玩具-科学实验套装",
-      "message": "「益智玩具-科学实验套装」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "益智玩具-木质拼装",
-      "message": "「益智玩具-木质拼装」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "夏季刚需-驱蚊手环/便携驱蚊器",
-      "message": "「夏季刚需-驱蚊手环/便携驱蚊器」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "夏季刚需-便携USB小风扇",
-      "message": "「夏季刚需-便携USB小风扇」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "夏季刚需-防晒渔夫帽",
-      "message": "「夏季刚需-防晒渔夫帽」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "冬季保暖-暖手宝",
-      "message": "「冬季保暖-暖手宝」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "冬季保暖-加热手套",
-      "message": "「冬季保暖-加热手套」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "节日礼品-香薰蜡烛礼盒",
-      "message": "「节日礼品-香薰蜡烛礼盒」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    },
-    {
-      "type": "🟢 新蓝海发现",
-      "category": "节日装饰-新年LED灯串",
-      "message": "「节日装饰-新年LED灯串」蓝海评分7.0分，强烈推荐入场！",
-      "score": 7.0,
-      "priority": "high"
-    }
-  ],
+  "alerts": [],
   "summary": {
     "total_categories": 40,
     "strong_recommend": 35,
