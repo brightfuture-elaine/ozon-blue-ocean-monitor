@@ -32,6 +32,53 @@ PRICE_BENCHMARKS = {
     "智能穿戴-健身手环": (1200, 2000, "https://m.10100.com/encyclopedia/explain/68092342", "Ozon 3C客单价中位数1850₽"),
 }
 
+# 俄文关键词 -> 1688 中文搜索词。用更精准的中文词，而不是简单 split("-")[-1]
+# （否则会出现「互动类」「迷你套装」「加热毯」这种搜不出东西的词）
+CN_KEYWORDS = {
+    "умная кормушка для кошек": "智能自动喂食器 猫",
+    "автоматическая кормушка для кошек": "智能自动喂食器 猫",
+    "умная кормушка для маленьких собак": "智能自动喂食器 小型犬",
+    "автокормушка для собак малых пород": "智能自动喂食器 小型犬",
+    "поилка для кошек автоматическая": "猫咪饮水机 自动",
+    "игрушка для кошек интерактивная": "猫玩具 互动",
+    "держатель для туалета кошки": "猫砂盆 支架",
+    "щетка для удаления шерсти": "宠物除毛刷",
+    "органайзер для холодильника": "冰箱收纳盒",
+    "контейнеры для специй": "调料瓶 调料罐",
+    "полка складная для ванной": "浴室折叠置物架",
+    "сушилка для посуды компактная": "迷你沥水架",
+    "термометр для мяса электронный": "食物温度计 电子",
+    "многофункциональная терка для овощей": "多功能切菜器",
+    "дозатор для мыла автоматический": "自动皂液器",
+    "держатель для телефона в авто с зарядкой": "车载手机支架 无线充电",
+    "автоодеяло с подогревом": "车载加热毯",
+    "ароматизатор для авто деревянный": "木质车载香薰",
+    "органайзер для багажника авто": "汽车后备箱收纳箱",
+    "чехол на руль ледяной": "冰丝方向盘套",
+    "умный браслет фитнес": "智能手环 健身",
+    "часы детские с GPS трекером": "儿童GPS手表",
+    "кольцо умное для здоровья": "智能健康戒指",
+    "садовые ножницы": "修枝剪 园艺剪刀",
+    "набор инструментов для сада мини": "迷你园艺工具套装",
+    "светильник для растений LED": "LED植物生长灯",
+    "фонарь солнечный для сада": "太阳能庭院灯",
+    "гамак портативный": "便携吊床",
+    "магнитные блоки для детей": "儿童磁力片",
+    "набор для каллиграфии": "书法套装",
+    "набор научных экспериментов для детей": "儿童科学实验套装",
+    "конструктор деревянный": "木质积木",
+    "репеллент от комаров портативный": "驱蚊手环 便携驱蚊器",
+    "веер USB портативный": "USB小风扇 便携",
+    "солнцезащитная шапка рыбака": "防晒渔夫帽",
+    "портативный обогреватель для рук": "暖手宝 便携",
+    "перчатки с подогревом USB": "USB加热手套",
+    "свеча ароматическая в подарке": "香薰蜡烛礼盒",
+    "гирлянда новогодняя LED": "LED新年灯串",
+    "чехол для телефона": "手机壳",
+    "зимняя одежда для собак": "狗冬装",
+    "наушники беспроводные": "无线耳机",
+}
+
 PURCHASE_COST_BENCHMARKS = {
     "宠物智能-猫喂食器": (105, 180, "https://applet.10100.com/article/127251631", "智能/Wi-Fi喂食器采购约105–180元（高端带摄像头款180元）"),
     "宠物智能-小型犬喂食器": (105, 180, "https://applet.10100.com/article/127251631", "智能/Wi-Fi喂食器采购约105–180元（高端带摄像头款180元）"),
@@ -48,6 +95,29 @@ PURCHASE_COST_BENCHMARKS = {
 
 def ozon_url(keyword_ru):
     return f"https://www.ozon.ru/search/?text={quote(keyword_ru, safe='')}&sorting=rating"
+
+
+def g1688_url(keyword_cn):
+    """1688 搜索页用 GBK 编码；UTF-8 会被当成乱码"""
+    encoded = quote(keyword_cn, encoding="gbk", safe="")
+    return (f"https://s.1688.com/selloffer/offer_search.htm?keywords={encoded}"
+            "&n=y&netType=1%2C11&sortType=va_rmdank_desc")
+
+
+def pdd_url(keyword_cn):
+    """拼多多搜索页用 UTF-8 编码"""
+    encoded = quote(keyword_cn, encoding="utf-8", safe="")
+    return f"https://mobile.yangkeduo.com/search_result.html?search_key={encoded}"
+
+
+def sourcing_keyword(item):
+    """按俄文关键词映射到精准中文搜索词，映射不到再退回中文品类名"""
+    kw_ru = item.get("keyword_ru", "")
+    if kw_ru in CN_KEYWORDS:
+        return CN_KEYWORDS[kw_ru]
+    # 兜底：用中文品类名去掉「（红海对照）」等括号备注
+    category = item.get("category", "")
+    return category.split("-")[-1].split("（")[0].strip()
 
 
 def cny(value):
@@ -172,6 +242,9 @@ def build_picks(data, now):
             priority = "C 级 · 观察"
 
         sale_cny = cny(avg_price)
+        source_kw = sourcing_keyword(item)
+        source_url = g1688_url(source_kw)
+        backup_url = pdd_url(source_kw)
         cost_bench = PURCHASE_COST_BENCHMARKS.get(item.get("category", ""))
         if cost_bench:
             purchase_cost = round((cost_bench[0] + cost_bench[1]) / 2, 1)
@@ -223,8 +296,8 @@ def build_picks(data, now):
                 "hot_price_range_rub": hot_range,
                 "price_basis": price_basis,
                 "price_source_url": price_source_url,
-                "search_keyword": item.get("category", "").split("-")[-1],
-                "search_url": "",
+                "search_keyword": source_kw,
+                "search_url": source_url,
                 "price_range_cny": f"¥{price_min}–{price_max}",
                 "suggested_ozon_price": f"{int(avg_price)}₽",
                 "suggested_ozon_price_cny": f"¥{cny(avg_price)}",
@@ -239,7 +312,7 @@ def build_picks(data, now):
                 "suppliers_count": "需实地调研",
                 "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
                 "backup_platform": "拼多多",
-                "backup_search_url": "",
+                "backup_search_url": backup_url,
             },
         }
         output["picks"].append(pick)
