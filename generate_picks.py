@@ -16,6 +16,32 @@ RUB_TO_CNY = 0.075
 LOGISTICS_CNY_PER_KG = 45
 LOGISTICS_HANDLING_CNY = 6
 
+PRICE_BENCHMARKS = {
+    "宠物智能-猫喂食器": (800, 1500, "https://www.10100.com/encyclopedia/explain/66509146", "Ozon Analytics：自动喂食器800–1500₽转化率最佳"),
+    "宠物智能-小型犬喂食器": (800, 1500, "https://www.10100.com/encyclopedia/explain/66509146", "Ozon Analytics：自动喂食器800–1500₽转化率最佳"),
+    "宠物智能-猫饮水机": (600, 1200, "https://m.10100.com/encyclopedia/explain/68092342", "Ozon：宠物用品600–1200₽动销率最高"),
+    "宠物玩具-互动类": (600, 1200, "https://m.10100.com/encyclopedia/explain/68092342", "Ozon：宠物用品600–1200₽动销率最高"),
+    "厨房工具-调料瓶/罐": (299, 599, "https://www.10100.com/encyclopedia/6/75554096", "Ozon Seller Analytics：玻璃调味瓶299–599₽转化率1.8倍"),
+    "厨房工具-食物温度计": (800, 1500, "https://www.10100.com/encyclopedia/5/68075851", "Ozon选品指南：平台销量集中800–3000₽"),
+    "家居智能-自动皂液器": (1200, 2500, "https://www.indexbox.io/store/russia-kw-soap-dispenser-840-market-analysis-forecast-size-trends-and-insights", "IndexBox：中国产自动皂液器1200–2500₽"),
+    "车载配件-无线充电手机支架": (599, 899, "https://www.10100.com/encyclopedia/explain/66498875", "Ozon本土店TOP10手机支架客单价599–899₽"),
+    "车载冬季-加热毯": (3500, 5000, "https://applet.10100.com/article/127251631", "10100：智能APP电热毯售价3500–5000₽"),
+    "智能穿戴-健身手环": (1200, 2000, "https://m.10100.com/encyclopedia/explain/68092342", "Ozon 3C客单价中位数1850₽"),
+}
+
+PURCHASE_COST_BENCHMARKS = {
+    "宠物智能-猫喂食器": (30, 50, "https://applet.10100.com/article/127251631", "小型自动喂食器成本30–50元"),
+    "宠物智能-小型犬喂食器": (30, 50, "https://applet.10100.com/article/127251631", "小型自动喂食器成本30–50元"),
+    "宠物智能-猫饮水机": (40, 60, "https://applet.10100.com/article/127251631", "宠物小家电成本区间估算"),
+    "宠物玩具-互动类": (10, 20, "https://applet.10100.com/article/127251631", "宠物护理小物成本10–20元"),
+    "厨房工具-调料瓶/罐": (10, 20, "https://www.10100.com/encyclopedia/6/75554096", "玻璃调味瓶套装成本估算"),
+    "厨房工具-食物温度计": (15, 30, "https://www.10100.com/encyclopedia/5/68075851", "电子小件成本估算"),
+    "家居智能-自动皂液器": (20, 40, "https://yiwugo.com/product/detail/987151241.html", "ABS感应皂液器成本估算"),
+    "车载配件-无线充电手机支架": (15, 15, "https://mp.weixin.qq.com/s?__biz=MzYzMjAwMTc5OQ==&mid=2247484085&idx=4", "车载手机支架采购约15元"),
+    "车载冬季-加热毯": (40, 60, "https://applet.10100.com/article/127251631", "智能电热毯成本40–60元"),
+    "智能穿戴-健身手环": (40, 80, "https://m.10100.com/encyclopedia/explain/68092342", "智能手环成本估算"),
+}
+
 
 def ozon_url(keyword_ru):
     return f"https://www.ozon.ru/search/?text={quote(keyword_ru, safe='')}&sorting=rating"
@@ -61,7 +87,7 @@ def build_picks(data, now):
     output = {
         "date": now.strftime("%Y-%m-%d"),
         "updated": now.isoformat(timespec="seconds"),
-        "data_source": "每日监控数据自动生成；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
+        "data_source": "建议价优先取公开Ozon热销价格带中位数；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
         "market_context": {
             "ozon_overview": (
                 f"监控 {summary.get('total_categories', len(ranking))} 个品类，"
@@ -113,9 +139,26 @@ def build_picks(data, now):
             + f"低评分占比 {metrics.get('low_rating_ratio', 0) * 100:.0f}%。"
         )
 
-        price_min = cny(metrics.get("price_min", 200))
-        price_max = cny(metrics.get("price_max", 1200))
-        avg_price = metrics.get("avg_price", 500)
+        bench = PRICE_BENCHMARKS.get(item.get("category", ""))
+        if bench:
+            rub_low, rub_high, bench_url, bench_note = bench
+            price_min = cny(rub_low)
+            price_max = cny(rub_high)
+            avg_price = (rub_low + rub_high) / 2
+            hot_range = f"{rub_low}–{rub_high}₽"
+            price_basis = "公开热销价格带"
+            price_note = bench_note
+            price_source_url = bench_url
+        else:
+            rub_low = metrics.get("price_min", 200)
+            rub_high = metrics.get("price_max", 1200)
+            price_min = cny(rub_low)
+            price_max = cny(rub_high)
+            avg_price = metrics.get("avg_price", 500)
+            hot_range = "未覆盖"
+            price_basis = "品类模板估算"
+            price_note = "无公开热销价格带数据，使用品类模板"
+            price_source_url = ""
         if score >= 10:
             priority = "S 级 · 优先验证"
         elif score >= 8:
@@ -126,13 +169,24 @@ def build_picks(data, now):
             priority = "C 级 · 观察"
 
         sale_cny = cny(avg_price)
-        purchase_cost = round((price_min + price_max) / 2, 1)
+        cost_bench = PURCHASE_COST_BENCHMARKS.get(item.get("category", ""))
+        if cost_bench:
+            purchase_cost = round((cost_bench[0] + cost_bench[1]) / 2, 1)
+            purchase_basis = cost_bench[3]
+            purchase_source = cost_bench[2]
+        else:
+            purchase_cost = None
+            purchase_basis = "无公开成本数据，需自行填写采购价"
+            purchase_source = ""
+
         logistics = logistics_cost_cny(intel.get("logistics_type", "轻小件"))
         commission = round(sale_cny * commission_rate(intel.get("commission", "10-12%")), 1)
-        net_profit = round(sale_cny - purchase_cost - logistics - commission, 1)
-        net_margin = round(net_profit / sale_cny * 100, 1) if sale_cny else 0.0
+        net_profit = None if purchase_cost is None else round(sale_cny - purchase_cost - logistics - commission, 1)
+        net_margin = None if net_profit is None else (round(net_profit / sale_cny * 100, 1) if sale_cny else 0.0)
 
-        if net_profit <= 0:
+        if net_profit is None:
+            profit = "待填采购价"
+        elif net_profit <= 0:
             profit = f"亏损（估算 {net_profit} 元）"
         elif net_margin >= 30:
             profit = f"高（净利 {net_margin}%）"
@@ -141,7 +195,10 @@ def build_picks(data, now):
         else:
             profit = f"低（净利 {net_margin}%）"
 
-        reasoning += f"；扣除采购/物流/佣金后估算净利 {net_profit} 元（{net_margin}%）。"
+        reasoning += (
+            f"；定价依据：{price_note}。"
+            f"扣除采购/物流/佣金后估算净利 {net_profit} 元（{net_margin}%）。"
+        )
 
         pick = {
             "rank": idx,
@@ -160,12 +217,17 @@ def build_picks(data, now):
             },
             "sourcing": {
                 "platform": "1688",
+                "hot_price_range_rub": hot_range,
+                "price_basis": price_basis,
+                "price_source_url": price_source_url,
                 "search_keyword": item.get("category", "").split("-")[-1],
                 "search_url": "",
                 "price_range_cny": f"¥{price_min}–{price_max}",
                 "suggested_ozon_price": f"{int(avg_price)}₽",
                 "suggested_ozon_price_cny": f"¥{cny(avg_price)}",
                 "purchase_cost_cny": purchase_cost,
+                "purchase_cost_basis": purchase_basis,
+                "purchase_cost_source": purchase_source,
                 "logistics_cost_cny": logistics,
                 "commission_cny": commission,
                 "net_profit_cny": net_profit,

@@ -701,12 +701,14 @@ function renderPicks(data){
         <div class="pick-section">
           <h4>🔗 货源信息</h4>
           <div class="data-row"><span class="dt">平台</span><span class="dd" style="color:var(--accent-cyan)">${s.platform||'-'}</span></div>
-          <div class="data-row"><span class="dt">采购价(CNY)</span><span class="dd" style="color:var(--accent-green)">${s.price_range_cny||'-'}</span></div>
+          <div class="data-row"><span class="dt">同类售价区间(CNY)</span><span class="dd">${s.price_range_cny||'-'}</span></div>
           <div class="data-row"><span class="dt">Ozon建议售价</span><span class="dd" style="color:var(--accent-orange)">${s.suggested_ozon_price||'-'}</span></div>
+          <div class="data-row"><span class="dt">热销价格带</span><span class="dd">${s.hot_price_range_rub||'-'}</span></div>
+          <div class="data-row"><span class="dt">定价依据</span><span class="dd" style="font-size:11px">${s.price_basis||'-'}</span></div>
           <div class="data-row"><span class="dt">采购成本(估)</span><span class="dd">${s.purchase_cost_cny??'-'} 元</span></div>
           <div class="data-row"><span class="dt">物流费(估)</span><span class="dd">${s.logistics_cost_cny??'-'} 元</span></div>
           <div class="data-row"><span class="dt">平台佣金(估)</span><span class="dd">${s.commission_cny??'-'} 元</span></div>
-          <div class="data-row"><span class="dt">净利润(估)</span><span class="dd" style="color:${(s.net_profit_cny||0)>0?'var(--accent-green)':'var(--accent-red)'}">${s.net_profit_cny??'-'} 元 (${s.net_margin??'-'}%)</span></div>
+          <div class="data-row"><span class="dt">净利润(估)</span><span class="dd" style="color:${s.net_profit_cny===null?'var(--muted-foreground)':(s.net_profit_cny>0?'var(--accent-green)':'var(--accent-red)')}">${s.net_profit_cny??'-'} 元 (${s.net_margin??'-'}%)</span></div>
           <div class="data-row"><span class="dt">利润判断</span><span class="dd">${s.profit_estimate||'-'}</span></div>
           <div class="data-row"><span class="dt">供应商</span><span class="dd">${s.suppliers_count||'-'}</span></div>
           <div style="margin-top:10px">
