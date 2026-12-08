@@ -61,7 +61,11 @@ def main():
     if not run_step("analyzer.py", "蓝海评分分析"):
         return
 
-    # Step 3: 选品数据更新
+    # Step 3: 选品日报自动生成
+    if not run_step("generate_picks.py", "生成选品日报数据"):
+        return
+
+    # Step 4: 选品数据更新
     print("\n" + "─" * 40)
     print("📊 数据来源汇总:")
     print("   - Ozon官方报告（Q1 2026, Q3 2025）")
