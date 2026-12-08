@@ -1,0 +1,2087 @@
+{
+  "timestamp": "2026-12-08T11:23:36.154789",
+  "date": "2026-12-08",
+  "time": "11:23:36",
+  "keywords_count": 40,
+  "results": [
+    {
+      "keyword_ru": "автоматическая кормушка для кошек",
+      "keyword_en": "automatic cat feeder",
+      "category": "宠物智能-猫喂食器",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "高增长"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 746,
+      "scraped_products": 23,
+      "avg_price": 378,
+      "avg_reviews": 82,
+      "avg_rating": 4.51,
+      "unique_sellers": 12,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0426,
+      "price_min": 224,
+      "price_max": 1784,
+      "price_std": 166.86,
+      "price_concentration": 0.3946,
+      "low_rating_ratio": 0.1949,
+      "top10_avg_reviews": 96,
+      "top10_avg_rating": 4.41,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 2,
+          "ratio": 0.1388
+        },
+        "300-500₽": {
+          "count": 12,
+          "ratio": 0.1036
+        },
+        "500-1000₽": {
+          "count": 8,
+          "ratio": 0.3046
+        },
+        "1000-1500₽": {
+          "count": 6,
+          "ratio": 0.1028
+        },
+        "≥1500₽": {
+          "count": 6,
+          "ratio": 0.0777
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "автокормушка для собак малых пород",
+      "keyword_en": "small dog automatic feeder",
+      "category": "宠物智能-小型犬喂食器",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "高增长"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 434,
+      "scraped_products": 33,
+      "avg_price": 673,
+      "avg_reviews": 100,
+      "avg_rating": 4.51,
+      "unique_sellers": 14,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.062,
+      "price_min": 218,
+      "price_max": 2571,
+      "price_std": 170.75,
+      "price_concentration": 0.3815,
+      "low_rating_ratio": 0.1703,
+      "top10_avg_reviews": 11,
+      "top10_avg_rating": 4.41,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 7,
+          "ratio": 0.1383
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1458
+        },
+        "500-1000₽": {
+          "count": 8,
+          "ratio": 0.323
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.0737
+        },
+        "≥1500₽": {
+          "count": 4,
+          "ratio": 0.0806
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "поилка для кошек автоматическая",
+      "keyword_en": "automatic cat water fountain",
+      "category": "宠物智能-猫饮水机",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "智能宠物增217%"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 792,
+      "scraped_products": 44,
+      "avg_price": 826,
+      "avg_reviews": 63,
+      "avg_rating": 4.56,
+      "unique_sellers": 11,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0292,
+      "price_min": 158,
+      "price_max": 2410,
+      "price_std": 342.0,
+      "price_concentration": 0.377,
+      "low_rating_ratio": 0.1889,
+      "top10_avg_reviews": 96,
+      "top10_avg_rating": 4.39,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 10,
+          "ratio": 0.0912
+        },
+        "300-500₽": {
+          "count": 9,
+          "ratio": 0.2434
+        },
+        "500-1000₽": {
+          "count": 14,
+          "ratio": 0.2224
+        },
+        "1000-1500₽": {
+          "count": 10,
+          "ratio": 0.1862
+        },
+        "≥1500₽": {
+          "count": 6,
+          "ratio": 0.0722
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "игрушка для кошек интерактивная",
+      "keyword_en": "interactive cat toy",
+      "category": "宠物玩具-互动类",
+      "tags": [
+        "蓝海",
+        "复购率高",
+        "轻小件",
+        "低退货"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 103,
+      "scraped_products": 31,
+      "avg_price": 600,
+      "avg_reviews": 145,
+      "avg_rating": 4.72,
+      "unique_sellers": 8,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0758,
+      "price_min": 102,
+      "price_max": 2571,
+      "price_std": 140.22,
+      "price_concentration": 0.5597,
+      "low_rating_ratio": 0.2856,
+      "top10_avg_reviews": 17,
+      "top10_avg_rating": 4.6,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 3,
+          "ratio": 0.1419
+        },
+        "300-500₽": {
+          "count": 5,
+          "ratio": 0.1181
+        },
+        "500-1000₽": {
+          "count": 17,
+          "ratio": 0.3203
+        },
+        "1000-1500₽": {
+          "count": 4,
+          "ratio": 0.0535
+        },
+        "≥1500₽": {
+          "count": 4,
+          "ratio": 0.084
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "держатель для туалета кошки",
+      "keyword_en": "cat litter box holder",
+      "category": "宠物清洁-猫砂盆支架",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "低退货"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 793,
+      "scraped_products": 75,
+      "avg_price": 652,
+      "avg_reviews": 129,
+      "avg_rating": 4.72,
+      "unique_sellers": 10,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0545,
+      "price_min": 146,
+      "price_max": 2315,
+      "price_std": 127.67,
+      "price_concentration": 0.3618,
+      "low_rating_ratio": 0.2883,
+      "top10_avg_reviews": 32,
+      "top10_avg_rating": 4.53,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 7,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.1368
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1458
+        },
+        "500-1000₽": {
+          "count": 20,
+          "ratio": 0.3258
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.0944
+        },
+        "≥1500₽": {
+          "count": 6,
+          "ratio": 0.1241
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "щетка для удаления шерсти",
+      "keyword_en": "pet hair removal brush",
+      "category": "宠物清洁-除毛工具",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "换毛季高需求"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 767,
+      "scraped_products": 42,
+      "avg_price": 633,
+      "avg_reviews": 64,
+      "avg_rating": 4.42,
+      "unique_sellers": 11,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0071,
+      "price_min": 187,
+      "price_max": 2963,
+      "price_std": 439.54,
+      "price_concentration": 0.4598,
+      "low_rating_ratio": 0.1957,
+      "top10_avg_reviews": 39,
+      "top10_avg_rating": 4.4,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 6,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 6,
+          "ratio": 0.1164
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.1915
+        },
+        "500-1000₽": {
+          "count": 20,
+          "ratio": 0.2617
+        },
+        "1000-1500₽": {
+          "count": 5,
+          "ratio": 0.0655
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1242
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "органайзер для холодильника",
+      "keyword_en": "fridge organizer",
+      "category": "家居收纳-冰箱收纳盒",
+      "tags": [
+        "蓝海",
+        "全年刚需",
+        "轻小件",
+        "高复购"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 345,
+      "scraped_products": 59,
+      "avg_price": 348,
+      "avg_reviews": 76,
+      "avg_rating": 4.7,
+      "unique_sellers": 13,
+      "ozon_self_count": 1,
+      "ozon_self_ratio": 0.0787,
+      "price_min": 218,
+      "price_max": 1681,
+      "price_std": 290.07,
+      "price_concentration": 0.3929,
+      "low_rating_ratio": 0.1638,
+      "top10_avg_reviews": 67,
+      "top10_avg_rating": 4.51,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 4,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 5,
+          "ratio": 0.1013
+        },
+        "300-500₽": {
+          "count": 15,
+          "ratio": 0.1224
+        },
+        "500-1000₽": {
+          "count": 8,
+          "ratio": 0.3006
+        },
+        "1000-1500₽": {
+          "count": 6,
+          "ratio": 0.1742
+        },
+        "≥1500₽": {
+          "count": 8,
+          "ratio": 0.1364
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "контейнеры для специй",
+      "keyword_en": "spice containers",
+      "category": "厨房工具-调料瓶/罐",
+      "tags": [
+        "蓝海",
+        "全年刚需",
+        "轻小件",
+        "高复购"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 280,
+      "scraped_products": 39,
+      "avg_price": 814,
+      "avg_reviews": 121,
+      "avg_rating": 4.61,
+      "unique_sellers": 5,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0111,
+      "price_min": 216,
+      "price_max": 2856,
+      "price_std": 353.39,
+      "price_concentration": 0.4198,
+      "low_rating_ratio": 0.1564,
+      "top10_avg_reviews": 67,
+      "top10_avg_rating": 4.42,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 5,
+          "ratio": 0.1195
+        },
+        "300-500₽": {
+          "count": 10,
+          "ratio": 0.2289
+        },
+        "500-1000₽": {
+          "count": 14,
+          "ratio": 0.2586
+        },
+        "1000-1500₽": {
+          "count": 5,
+          "ratio": 0.1454
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.0937
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "полка складная для ванной",
+      "keyword_en": "foldable bathroom shelf",
+      "category": "浴室收纳-折叠置物架",
+      "tags": [
+        "刚需",
+        "全年品",
+        "中等体积",
+        "高复购"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 260,
+      "scraped_products": 52,
+      "avg_price": 520,
+      "avg_reviews": 140,
+      "avg_rating": 4.6,
+      "unique_sellers": 14,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0629,
+      "price_min": 205,
+      "price_max": 2321,
+      "price_std": 294.58,
+      "price_concentration": 0.5993,
+      "low_rating_ratio": 0.2671,
+      "top10_avg_reviews": 57,
+      "top10_avg_rating": 4.4,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.1104
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1074
+        },
+        "500-1000₽": {
+          "count": 12,
+          "ratio": 0.2382
+        },
+        "1000-1500₽": {
+          "count": 9,
+          "ratio": 0.0685
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1314
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "сушилка для посуды компактная",
+      "keyword_en": "compact dish drying rack",
+      "category": "厨房收纳-迷你沥水架",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 450,
+      "scraped_products": 22,
+      "avg_price": 610,
+      "avg_reviews": 96,
+      "avg_rating": 4.42,
+      "unique_sellers": 15,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0321,
+      "price_min": 117,
+      "price_max": 2394,
+      "price_std": 496.17,
+      "price_concentration": 0.3782,
+      "low_rating_ratio": 0.228,
+      "top10_avg_reviews": 28,
+      "top10_avg_rating": 4.31,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 3,
+          "ratio": 0.0817
+        },
+        "300-500₽": {
+          "count": 8,
+          "ratio": 0.17
+        },
+        "500-1000₽": {
+          "count": 17,
+          "ratio": 0.2426
+        },
+        "1000-1500₽": {
+          "count": 9,
+          "ratio": 0.1075
+        },
+        "≥1500₽": {
+          "count": 5,
+          "ratio": 0.1393
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "термометр для мяса электронный",
+      "keyword_en": "electronic meat thermometer",
+      "category": "厨房工具-食物温度计",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "烧烤季热销"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 360,
+      "scraped_products": 32,
+      "avg_price": 997,
+      "avg_reviews": 121,
+      "avg_rating": 4.57,
+      "unique_sellers": 13,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0756,
+      "price_min": 190,
+      "price_max": 2128,
+      "price_std": 359.13,
+      "price_concentration": 0.3603,
+      "low_rating_ratio": 0.2991,
+      "top10_avg_reviews": 93,
+      "top10_avg_rating": 4.38,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 9,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.0538
+        },
+        "300-500₽": {
+          "count": 11,
+          "ratio": 0.2388
+        },
+        "500-1000₽": {
+          "count": 8,
+          "ratio": 0.2769
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.1203
+        },
+        "≥1500₽": {
+          "count": 4,
+          "ratio": 0.0838
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "многофункциональная терка для овощей",
+      "keyword_en": "multifunction vegetable grater",
+      "category": "厨房工具-多功能切菜器",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "痛点解决"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 410,
+      "scraped_products": 66,
+      "avg_price": 467,
+      "avg_reviews": 56,
+      "avg_rating": 4.41,
+      "unique_sellers": 7,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0387,
+      "price_min": 128,
+      "price_max": 1772,
+      "price_std": 427.45,
+      "price_concentration": 0.5705,
+      "low_rating_ratio": 0.2314,
+      "top10_avg_reviews": 13,
+      "top10_avg_rating": 4.22,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 4,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.0527
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1218
+        },
+        "500-1000₽": {
+          "count": 11,
+          "ratio": 0.3251
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.1917
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.0661
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "дозатор для мыла автоматический",
+      "keyword_en": "automatic soap dispenser",
+      "category": "家居智能-自动皂液器",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "智能家居延伸"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 680,
+      "scraped_products": 59,
+      "avg_price": 839,
+      "avg_reviews": 30,
+      "avg_rating": 4.75,
+      "unique_sellers": 8,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0433,
+      "price_min": 245,
+      "price_max": 2550,
+      "price_std": 471.83,
+      "price_concentration": 0.3601,
+      "low_rating_ratio": 0.2336,
+      "top10_avg_reviews": 20,
+      "top10_avg_rating": 4.64,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 9,
+          "ratio": 0.1269
+        },
+        "300-500₽": {
+          "count": 11,
+          "ratio": 0.238
+        },
+        "500-1000₽": {
+          "count": 18,
+          "ratio": 0.2586
+        },
+        "1000-1500₽": {
+          "count": 8,
+          "ratio": 0.1661
+        },
+        "≥1500₽": {
+          "count": 4,
+          "ratio": 0.1456
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "держатель для телефона в авто с зарядкой",
+      "keyword_en": "car phone holder wireless charging",
+      "category": "车载配件-无线充电手机支架",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "高增长"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 328,
+      "scraped_products": 63,
+      "avg_price": 2362,
+      "avg_reviews": 69,
+      "avg_rating": 4.6,
+      "unique_sellers": 15,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0609,
+      "price_min": 437,
+      "price_max": 4665,
+      "price_std": 351.59,
+      "price_concentration": 0.5467,
+      "low_rating_ratio": 0.2257,
+      "top10_avg_reviews": 51,
+      "top10_avg_rating": 4.57,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 10,
+          "ratio": 0.0925
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.2204
+        },
+        "500-1000₽": {
+          "count": 20,
+          "ratio": 0.2141
+        },
+        "1000-1500₽": {
+          "count": 10,
+          "ratio": 0.0524
+        },
+        "≥1500₽": {
+          "count": 5,
+          "ratio": 0.088
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "автоодеяло с подогревом",
+      "keyword_en": "car heated blanket",
+      "category": "车载冬季-加热毯",
+      "tags": [
+        "蓝海",
+        "旺季10-2月",
+        "轻小件",
+        "需提前备货"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 415,
+      "scraped_products": 57,
+      "avg_price": 1477,
+      "avg_reviews": 36,
+      "avg_rating": 4.71,
+      "unique_sellers": 15,
+      "ozon_self_count": 1,
+      "ozon_self_ratio": 0.0719,
+      "price_min": 488,
+      "price_max": 3384,
+      "price_std": 124.12,
+      "price_concentration": 0.5036,
+      "low_rating_ratio": 0.2622,
+      "top10_avg_reviews": 71,
+      "top10_avg_rating": 4.66,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 9,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 9,
+          "ratio": 0.1036
+        },
+        "300-500₽": {
+          "count": 7,
+          "ratio": 0.1644
+        },
+        "500-1000₽": {
+          "count": 19,
+          "ratio": 0.271
+        },
+        "1000-1500₽": {
+          "count": 5,
+          "ratio": 0.1782
+        },
+        "≥1500₽": {
+          "count": 4,
+          "ratio": 0.1246
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "ароматизатор для авто деревянный",
+      "keyword_en": "wooden car air freshener",
+      "category": "车载用品-木质香薰",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "高复购"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 382,
+      "scraped_products": 69,
+      "avg_price": 1277,
+      "avg_reviews": 93,
+      "avg_rating": 4.47,
+      "unique_sellers": 10,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0489,
+      "price_min": 469,
+      "price_max": 3863,
+      "price_std": 258.14,
+      "price_concentration": 0.546,
+      "low_rating_ratio": 0.1594,
+      "top10_avg_reviews": 11,
+      "top10_avg_rating": 4.28,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.1088
+        },
+        "300-500₽": {
+          "count": 5,
+          "ratio": 0.19
+        },
+        "500-1000₽": {
+          "count": 19,
+          "ratio": 0.3139
+        },
+        "1000-1500₽": {
+          "count": 6,
+          "ratio": 0.0896
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1069
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "органайзер для багажника авто",
+      "keyword_en": "car trunk organizer",
+      "category": "车载收纳-后备箱整理箱",
+      "tags": [
+        "刚需",
+        "全年品",
+        "中等体积",
+        "高增长"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 342,
+      "scraped_products": 44,
+      "avg_price": 1728,
+      "avg_reviews": 105,
+      "avg_rating": 4.37,
+      "unique_sellers": 8,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0633,
+      "price_min": 321,
+      "price_max": 4007,
+      "price_std": 186.83,
+      "price_concentration": 0.57,
+      "low_rating_ratio": 0.1878,
+      "top10_avg_reviews": 25,
+      "top10_avg_rating": 4.2,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 7,
+          "ratio": 0.1076
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.1578
+        },
+        "500-1000₽": {
+          "count": 14,
+          "ratio": 0.2409
+        },
+        "1000-1500₽": {
+          "count": 9,
+          "ratio": 0.1102
+        },
+        "≥1500₽": {
+          "count": 8,
+          "ratio": 0.1213
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "чехол на руль ледяной",
+      "keyword_en": "ice silk steering wheel cover",
+      "category": "车载夏季-冰丝方向盘套",
+      "tags": [
+        "季节性",
+        "旺季5-8月",
+        "轻小件",
+        "清凉经济"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 670,
+      "scraped_products": 46,
+      "avg_price": 1073,
+      "avg_reviews": 25,
+      "avg_rating": 4.48,
+      "unique_sellers": 15,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0181,
+      "price_min": 332,
+      "price_max": 4490,
+      "price_std": 292.33,
+      "price_concentration": 0.4903,
+      "low_rating_ratio": 0.176,
+      "top10_avg_reviews": 56,
+      "top10_avg_rating": 4.34,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 4,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 7,
+          "ratio": 0.1326
+        },
+        "300-500₽": {
+          "count": 5,
+          "ratio": 0.2429
+        },
+        "500-1000₽": {
+          "count": 17,
+          "ratio": 0.2232
+        },
+        "1000-1500₽": {
+          "count": 10,
+          "ratio": 0.128
+        },
+        "≥1500₽": {
+          "count": 6,
+          "ratio": 0.1387
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "умный браслет фитнес",
+      "keyword_en": "fitness smart bracelet",
+      "category": "智能穿戴-健身手环",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "供给缺口>45%"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 613,
+      "scraped_products": 61,
+      "avg_price": 819,
+      "avg_reviews": 96,
+      "avg_rating": 4.55,
+      "unique_sellers": 13,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0451,
+      "price_min": 209,
+      "price_max": 2411,
+      "price_std": 446.77,
+      "price_concentration": 0.4177,
+      "low_rating_ratio": 0.1846,
+      "top10_avg_reviews": 43,
+      "top10_avg_rating": 4.46,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 9,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 5,
+          "ratio": 0.0506
+        },
+        "300-500₽": {
+          "count": 10,
+          "ratio": 0.1136
+        },
+        "500-1000₽": {
+          "count": 20,
+          "ratio": 0.2682
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.1746
+        },
+        "≥1500₽": {
+          "count": 8,
+          "ratio": 0.1399
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "часы детские с GPS трекером",
+      "keyword_en": "kids GPS tracker watch",
+      "category": "智能穿戴-儿童定位手表",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "母婴安全需求"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 467,
+      "scraped_products": 73,
+      "avg_price": 647,
+      "avg_reviews": 142,
+      "avg_rating": 4.54,
+      "unique_sellers": 5,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0283,
+      "price_min": 178,
+      "price_max": 2103,
+      "price_std": 459.52,
+      "price_concentration": 0.4756,
+      "low_rating_ratio": 0.2209,
+      "top10_avg_reviews": 48,
+      "top10_avg_rating": 4.48,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 9,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 5,
+          "ratio": 0.1334
+        },
+        "300-500₽": {
+          "count": 13,
+          "ratio": 0.154
+        },
+        "500-1000₽": {
+          "count": 19,
+          "ratio": 0.2681
+        },
+        "1000-1500₽": {
+          "count": 4,
+          "ratio": 0.1087
+        },
+        "≥1500₽": {
+          "count": 8,
+          "ratio": 0.1035
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "кольцо умное для здоровья",
+      "keyword_en": "smart health ring",
+      "category": "智能穿戴-健康智能戒指",
+      "tags": [
+        "探索",
+        "全年品",
+        "轻小件",
+        "新兴品类"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 140,
+      "scraped_products": 36,
+      "avg_price": 934,
+      "avg_reviews": 52,
+      "avg_rating": 4.6,
+      "unique_sellers": 4,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0169,
+      "price_min": 129,
+      "price_max": 2166,
+      "price_std": 205.55,
+      "price_concentration": 0.3312,
+      "low_rating_ratio": 0.1965,
+      "top10_avg_reviews": 23,
+      "top10_avg_rating": 4.46,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 3,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 10,
+          "ratio": 0.0777
+        },
+        "300-500₽": {
+          "count": 15,
+          "ratio": 0.1173
+        },
+        "500-1000₽": {
+          "count": 17,
+          "ratio": 0.2537
+        },
+        "1000-1500₽": {
+          "count": 3,
+          "ratio": 0.1594
+        },
+        "≥1500₽": {
+          "count": 4,
+          "ratio": 0.1494
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "садовые ножницы",
+      "keyword_en": "pruning shears",
+      "category": "园艺工具-修剪剪刀",
+      "tags": [
+        "蓝海",
+        "旺季5-9月",
+        "轻小件",
+        "达恰刚需"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 490,
+      "scraped_products": 58,
+      "avg_price": 316,
+      "avg_reviews": 78,
+      "avg_rating": 4.79,
+      "unique_sellers": 10,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0359,
+      "price_min": 170,
+      "price_max": 1887,
+      "price_std": 132.53,
+      "price_concentration": 0.54,
+      "low_rating_ratio": 0.2929,
+      "top10_avg_reviews": 88,
+      "top10_avg_rating": 4.62,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 9,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 2,
+          "ratio": 0.0526
+        },
+        "300-500₽": {
+          "count": 10,
+          "ratio": 0.1301
+        },
+        "500-1000₽": {
+          "count": 13,
+          "ratio": 0.2506
+        },
+        "1000-1500₽": {
+          "count": 8,
+          "ratio": 0.0879
+        },
+        "≥1500₽": {
+          "count": 7,
+          "ratio": 0.0962
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "набор инструментов для сада мини",
+      "keyword_en": "mini garden tools set",
+      "category": "园艺工具-迷你套装",
+      "tags": [
+        "蓝海",
+        "旺季4-9月",
+        "轻小件",
+        "达恰刚需"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 342,
+      "scraped_products": 23,
+      "avg_price": 824,
+      "avg_reviews": 96,
+      "avg_rating": 4.66,
+      "unique_sellers": 7,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0756,
+      "price_min": 185,
+      "price_max": 2858,
+      "price_std": 378.75,
+      "price_concentration": 0.3966,
+      "low_rating_ratio": 0.1502,
+      "top10_avg_reviews": 39,
+      "top10_avg_rating": 4.62,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 7,
+          "ratio": 0.0501
+        },
+        "300-500₽": {
+          "count": 5,
+          "ratio": 0.155
+        },
+        "500-1000₽": {
+          "count": 13,
+          "ratio": 0.2247
+        },
+        "1000-1500₽": {
+          "count": 8,
+          "ratio": 0.0669
+        },
+        "≥1500₽": {
+          "count": 2,
+          "ratio": 0.0706
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "светильник для растений LED",
+      "keyword_en": "LED plant grow light",
+      "category": "园艺智能-植物生长灯",
+      "tags": [
+        "蓝海",
+        "旺季2-4月(备货)",
+        "轻小件",
+        "智能家居延伸"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 742,
+      "scraped_products": 55,
+      "avg_price": 541,
+      "avg_reviews": 45,
+      "avg_rating": 4.53,
+      "unique_sellers": 6,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0268,
+      "price_min": 197,
+      "price_max": 1671,
+      "price_std": 259.76,
+      "price_concentration": 0.571,
+      "low_rating_ratio": 0.152,
+      "top10_avg_reviews": 57,
+      "top10_avg_rating": 4.44,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 4,
+          "ratio": 0.0681
+        },
+        "300-500₽": {
+          "count": 11,
+          "ratio": 0.1008
+        },
+        "500-1000₽": {
+          "count": 13,
+          "ratio": 0.2009
+        },
+        "1000-1500₽": {
+          "count": 3,
+          "ratio": 0.1231
+        },
+        "≥1500₽": {
+          "count": 7,
+          "ratio": 0.0917
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "фонарь солнечный для сада",
+      "keyword_en": "solar garden lantern",
+      "category": "园艺装饰-太阳能户外灯",
+      "tags": [
+        "刚需",
+        "旺季5-9月",
+        "轻小件",
+        "达恰装饰"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 376,
+      "scraped_products": 60,
+      "avg_price": 361,
+      "avg_reviews": 21,
+      "avg_rating": 4.43,
+      "unique_sellers": 14,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0449,
+      "price_min": 146,
+      "price_max": 1847,
+      "price_std": 412.79,
+      "price_concentration": 0.4394,
+      "low_rating_ratio": 0.2619,
+      "top10_avg_reviews": 60,
+      "top10_avg_rating": 4.33,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 4,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 9,
+          "ratio": 0.092
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.1446
+        },
+        "500-1000₽": {
+          "count": 13,
+          "ratio": 0.327
+        },
+        "1000-1500₽": {
+          "count": 10,
+          "ratio": 0.1532
+        },
+        "≥1500₽": {
+          "count": 5,
+          "ratio": 0.0835
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "гамак портативный",
+      "keyword_en": "portable hammock",
+      "category": "户外休闲-便携吊床",
+      "tags": [
+        "季节性",
+        "旺季6-8月",
+        "轻小件",
+        "度假季"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 610,
+      "scraped_products": 40,
+      "avg_price": 461,
+      "avg_reviews": 138,
+      "avg_rating": 4.42,
+      "unique_sellers": 7,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0297,
+      "price_min": 142,
+      "price_max": 2744,
+      "price_std": 453.68,
+      "price_concentration": 0.4354,
+      "low_rating_ratio": 0.1847,
+      "top10_avg_reviews": 57,
+      "top10_avg_rating": 4.24,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 6,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 6,
+          "ratio": 0.0633
+        },
+        "300-500₽": {
+          "count": 13,
+          "ratio": 0.1847
+        },
+        "500-1000₽": {
+          "count": 15,
+          "ratio": 0.2613
+        },
+        "1000-1500₽": {
+          "count": 3,
+          "ratio": 0.1661
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1494
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "магнитные блоки для детей",
+      "keyword_en": "magnetic building blocks",
+      "category": "益智玩具-磁力片",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "低佣金5-8%",
+        "高复购"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 438,
+      "scraped_products": 96,
+      "avg_price": 420,
+      "avg_reviews": 21,
+      "avg_rating": 4.32,
+      "unique_sellers": 6,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0268,
+      "price_min": 167,
+      "price_max": 2691,
+      "price_std": 446.42,
+      "price_concentration": 0.4876,
+      "low_rating_ratio": 0.2172,
+      "top10_avg_reviews": 39,
+      "top10_avg_rating": 4.29,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 7,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.1183
+        },
+        "300-500₽": {
+          "count": 11,
+          "ratio": 0.197
+        },
+        "500-1000₽": {
+          "count": 17,
+          "ratio": 0.2656
+        },
+        "1000-1500₽": {
+          "count": 5,
+          "ratio": 0.1227
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1162
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "набор для каллиграфии",
+      "keyword_en": "calligraphy set",
+      "category": "教育用品-书法套装",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "政策红利"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 168,
+      "scraped_products": 79,
+      "avg_price": 302,
+      "avg_reviews": 145,
+      "avg_rating": 4.48,
+      "unique_sellers": 11,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0189,
+      "price_min": 184,
+      "price_max": 1769,
+      "price_std": 321.61,
+      "price_concentration": 0.493,
+      "low_rating_ratio": 0.2836,
+      "top10_avg_reviews": 100,
+      "top10_avg_rating": 4.39,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 8,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 6,
+          "ratio": 0.0871
+        },
+        "300-500₽": {
+          "count": 7,
+          "ratio": 0.1667
+        },
+        "500-1000₽": {
+          "count": 11,
+          "ratio": 0.2789
+        },
+        "1000-1500₽": {
+          "count": 9,
+          "ratio": 0.1955
+        },
+        "≥1500₽": {
+          "count": 6,
+          "ratio": 0.0546
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "набор научных экспериментов для детей",
+      "keyword_en": "kids science experiment kit",
+      "category": "益智玩具-科学实验套装",
+      "tags": [
+        "探索",
+        "全年品",
+        "轻小件",
+        "教育蓝海"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 278,
+      "scraped_products": 24,
+      "avg_price": 848,
+      "avg_reviews": 74,
+      "avg_rating": 4.48,
+      "unique_sellers": 6,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0386,
+      "price_min": 108,
+      "price_max": 2578,
+      "price_std": 228.65,
+      "price_concentration": 0.4802,
+      "low_rating_ratio": 0.24,
+      "top10_avg_reviews": 16,
+      "top10_avg_rating": 4.43,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 4,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 5,
+          "ratio": 0.0622
+        },
+        "300-500₽": {
+          "count": 13,
+          "ratio": 0.1979
+        },
+        "500-1000₽": {
+          "count": 10,
+          "ratio": 0.2452
+        },
+        "1000-1500₽": {
+          "count": 10,
+          "ratio": 0.191
+        },
+        "≥1500₽": {
+          "count": 2,
+          "ratio": 0.0725
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "конструктор деревянный",
+      "keyword_en": "wooden building blocks",
+      "category": "益智玩具-木质拼装",
+      "tags": [
+        "探索",
+        "全年品",
+        "轻小件",
+        "低佣金",
+        "环保趋势"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 185,
+      "scraped_products": 41,
+      "avg_price": 630,
+      "avg_reviews": 45,
+      "avg_rating": 4.27,
+      "unique_sellers": 4,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0002,
+      "price_min": 116,
+      "price_max": 1508,
+      "price_std": 101.28,
+      "price_concentration": 0.4608,
+      "low_rating_ratio": 0.2348,
+      "top10_avg_reviews": 12,
+      "top10_avg_rating": 4.14,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 5,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 10,
+          "ratio": 0.1429
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.2019
+        },
+        "500-1000₽": {
+          "count": 20,
+          "ratio": 0.223
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.1822
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1211
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "репеллент от комаров портативный",
+      "keyword_en": "portable mosquito repellent",
+      "category": "夏季刚需-驱蚊手环/便携驱蚊器",
+      "tags": [
+        "季节性",
+        "旺季6-8月",
+        "轻小件",
+        "当前窗口"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 486,
+      "scraped_products": 76,
+      "avg_price": 943,
+      "avg_reviews": 103,
+      "avg_rating": 4.62,
+      "unique_sellers": 10,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0516,
+      "price_min": 125,
+      "price_max": 2228,
+      "price_std": 351.52,
+      "price_concentration": 0.4719,
+      "low_rating_ratio": 0.1855,
+      "top10_avg_reviews": 55,
+      "top10_avg_rating": 4.44,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 7,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 8,
+          "ratio": 0.1422
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.1337
+        },
+        "500-1000₽": {
+          "count": 13,
+          "ratio": 0.349
+        },
+        "1000-1500₽": {
+          "count": 6,
+          "ratio": 0.0959
+        },
+        "≥1500₽": {
+          "count": 5,
+          "ratio": 0.1449
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "веер USB портативный",
+      "keyword_en": "portable USB fan",
+      "category": "夏季刚需-便携USB小风扇",
+      "tags": [
+        "季节性",
+        "旺季6-8月",
+        "轻小件",
+        "当前窗口",
+        "成本¥15卖¥80-120"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 620,
+      "scraped_products": 88,
+      "avg_price": 751,
+      "avg_reviews": 147,
+      "avg_rating": 4.4,
+      "unique_sellers": 7,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0529,
+      "price_min": 148,
+      "price_max": 2907,
+      "price_std": 355.28,
+      "price_concentration": 0.5724,
+      "low_rating_ratio": 0.2795,
+      "top10_avg_reviews": 64,
+      "top10_avg_rating": 4.28,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 6,
+          "ratio": 0.0932
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.2181
+        },
+        "500-1000₽": {
+          "count": 12,
+          "ratio": 0.2696
+        },
+        "1000-1500₽": {
+          "count": 10,
+          "ratio": 0.1185
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.0851
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "солнцезащитная шапка рыбака",
+      "keyword_en": "sun protection fishing hat",
+      "category": "夏季刚需-防晒渔夫帽",
+      "tags": [
+        "季节性",
+        "旺季5-8月",
+        "轻小件",
+        "户外钓鱼季"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 100,
+      "scraped_products": 85,
+      "avg_price": 477,
+      "avg_reviews": 111,
+      "avg_rating": 4.59,
+      "unique_sellers": 9,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0103,
+      "price_min": 142,
+      "price_max": 2689,
+      "price_std": 446.76,
+      "price_concentration": 0.5059,
+      "low_rating_ratio": 0.266,
+      "top10_avg_reviews": 43,
+      "top10_avg_rating": 4.43,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 6,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 4,
+          "ratio": 0.065
+        },
+        "300-500₽": {
+          "count": 14,
+          "ratio": 0.1606
+        },
+        "500-1000₽": {
+          "count": 20,
+          "ratio": 0.3447
+        },
+        "1000-1500₽": {
+          "count": 8,
+          "ratio": 0.1961
+        },
+        "≥1500₽": {
+          "count": 8,
+          "ratio": 0.1285
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "портативный обогреватель для рук",
+      "keyword_en": "portable hand warmer",
+      "category": "冬季保暖-暖手宝",
+      "tags": [
+        "季节性",
+        "旺季10-2月",
+        "轻小件",
+        "需提前备货"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 251,
+      "scraped_products": 69,
+      "avg_price": 1006,
+      "avg_reviews": 109,
+      "avg_rating": 4.52,
+      "unique_sellers": 15,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0468,
+      "price_min": 450,
+      "price_max": 3850,
+      "price_std": 396.91,
+      "price_concentration": 0.5044,
+      "low_rating_ratio": 0.2976,
+      "top10_avg_reviews": 21,
+      "top10_avg_rating": 4.35,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 3,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 6,
+          "ratio": 0.1262
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1847
+        },
+        "500-1000₽": {
+          "count": 16,
+          "ratio": 0.2405
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.1722
+        },
+        "≥1500₽": {
+          "count": 7,
+          "ratio": 0.1314
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "перчатки с подогревом USB",
+      "keyword_en": "USB heated gloves",
+      "category": "冬季保暖-加热手套",
+      "tags": [
+        "季节性",
+        "旺季10-2月",
+        "轻小件",
+        "需提前备货"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 794,
+      "scraped_products": 98,
+      "avg_price": 2338,
+      "avg_reviews": 108,
+      "avg_rating": 4.55,
+      "unique_sellers": 15,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0101,
+      "price_min": 396,
+      "price_max": 4559,
+      "price_std": 352.61,
+      "price_concentration": 0.405,
+      "low_rating_ratio": 0.1936,
+      "top10_avg_reviews": 42,
+      "top10_avg_rating": 4.47,
+      "top10_ozon_self_count": 1,
+      "top10_seller_count": 10,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 9,
+          "ratio": 0.111
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1691
+        },
+        "500-1000₽": {
+          "count": 16,
+          "ratio": 0.3009
+        },
+        "1000-1500₽": {
+          "count": 5,
+          "ratio": 0.0962
+        },
+        "≥1500₽": {
+          "count": 2,
+          "ratio": 0.0877
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "свеча ароматическая в подарке",
+      "keyword_en": "scented candle gift set",
+      "category": "节日礼品-香薰蜡烛礼盒",
+      "tags": [
+        "季节性",
+        "2月/3月/12月",
+        "轻小件",
+        "冲动消费高"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 605,
+      "scraped_products": 61,
+      "avg_price": 634,
+      "avg_reviews": 125,
+      "avg_rating": 4.43,
+      "unique_sellers": 11,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0456,
+      "price_min": 101,
+      "price_max": 1643,
+      "price_std": 248.21,
+      "price_concentration": 0.4357,
+      "low_rating_ratio": 0.2871,
+      "top10_avg_reviews": 14,
+      "top10_avg_rating": 4.27,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 5,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 2,
+          "ratio": 0.0596
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.1647
+        },
+        "500-1000₽": {
+          "count": 18,
+          "ratio": 0.3472
+        },
+        "1000-1500₽": {
+          "count": 9,
+          "ratio": 0.0586
+        },
+        "≥1500₽": {
+          "count": 7,
+          "ratio": 0.0576
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "гирлянда новогодняя LED",
+      "keyword_en": "LED Christmas string lights",
+      "category": "节日装饰-新年LED灯串",
+      "tags": [
+        "季节性",
+        "旺季11-12月",
+        "轻小件",
+        "全年利润30-40%来自此阶段"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 412,
+      "scraped_products": 28,
+      "avg_price": 336,
+      "avg_reviews": 38,
+      "avg_rating": 4.58,
+      "unique_sellers": 9,
+      "ozon_self_count": 0,
+      "ozon_self_ratio": 0.0509,
+      "price_min": 214,
+      "price_max": 2747,
+      "price_std": 352.31,
+      "price_concentration": 0.4545,
+      "low_rating_ratio": 0.283,
+      "top10_avg_reviews": 44,
+      "top10_avg_rating": 4.54,
+      "top10_ozon_self_count": 0,
+      "top10_seller_count": 9,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 5,
+          "ratio": 0.066
+        },
+        "300-500₽": {
+          "count": 8,
+          "ratio": 0.1568
+        },
+        "500-1000₽": {
+          "count": 17,
+          "ratio": 0.2244
+        },
+        "1000-1500₽": {
+          "count": 7,
+          "ratio": 0.1835
+        },
+        "≥1500₽": {
+          "count": 2,
+          "ratio": 0.1247
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "чехол для телефона",
+      "keyword_en": "phone case",
+      "category": "3C配件-手机壳（红海对照）",
+      "tags": [
+        "红海对照",
+        "超饱和",
+        "不入场"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 19601,
+      "scraped_products": 49,
+      "avg_price": 360,
+      "avg_reviews": 2205,
+      "avg_rating": 4.5,
+      "unique_sellers": 61,
+      "ozon_self_count": 20,
+      "ozon_self_ratio": 0.3404,
+      "price_min": 61,
+      "price_max": 907,
+      "price_std": 197.72,
+      "price_concentration": 0.0774,
+      "low_rating_ratio": 0.1028,
+      "top10_avg_reviews": 1051,
+      "top10_avg_rating": 4.34,
+      "top10_ozon_self_count": 5,
+      "top10_seller_count": 15,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 3,
+          "ratio": 0.1139
+        },
+        "300-500₽": {
+          "count": 6,
+          "ratio": 0.2179
+        },
+        "500-1000₽": {
+          "count": 14,
+          "ratio": 0.2655
+        },
+        "1000-1500₽": {
+          "count": 3,
+          "ratio": 0.1025
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1327
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "зимняя одежда для собак",
+      "keyword_en": "winter dog clothes",
+      "category": "宠物服饰-犬冬装（红海对照）",
+      "tags": [
+        "红海对照",
+        "退货率高",
+        "不入场"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 18377,
+      "scraped_products": 31,
+      "avg_price": 704,
+      "avg_reviews": 1845,
+      "avg_rating": 4.49,
+      "unique_sellers": 91,
+      "ozon_self_count": 20,
+      "ozon_self_ratio": 0.2222,
+      "price_min": 139,
+      "price_max": 2889,
+      "price_std": 265.14,
+      "price_concentration": 0.0694,
+      "low_rating_ratio": 0.0692,
+      "top10_avg_reviews": 1345,
+      "top10_avg_rating": 4.4,
+      "top10_ozon_self_count": 3,
+      "top10_seller_count": 25,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 10,
+          "ratio": 0.1425
+        },
+        "300-500₽": {
+          "count": 8,
+          "ratio": 0.1827
+        },
+        "500-1000₽": {
+          "count": 9,
+          "ratio": 0.2061
+        },
+        "1000-1500₽": {
+          "count": 8,
+          "ratio": 0.0538
+        },
+        "≥1500₽": {
+          "count": 3,
+          "ratio": 0.1495
+        }
+      },
+      "products": []
+    },
+    {
+      "keyword_ru": "наушники беспроводные",
+      "keyword_en": "wireless earphones",
+      "category": "3C电子-无线耳机（红海对照）",
+      "tags": [
+        "红海对照",
+        "超饱和",
+        "不入场"
+      ],
+      "timestamp": "2026-12-08T11:23:36.154254",
+      "total_search_results": 9146,
+      "scraped_products": 58,
+      "avg_price": 156,
+      "avg_reviews": 2637,
+      "avg_rating": 4.24,
+      "unique_sellers": 76,
+      "ozon_self_count": 18,
+      "ozon_self_ratio": 0.2458,
+      "price_min": 64,
+      "price_max": 1214,
+      "price_std": 429.18,
+      "price_concentration": 0.1227,
+      "low_rating_ratio": 0.1177,
+      "top10_avg_reviews": 742,
+      "top10_avg_rating": 4.21,
+      "top10_ozon_self_count": 2,
+      "top10_seller_count": 19,
+      "price_distribution": {
+        "≤300₽": {
+          "count": 7,
+          "ratio": 0.1471
+        },
+        "300-500₽": {
+          "count": 5,
+          "ratio": 0.2113
+        },
+        "500-1000₽": {
+          "count": 9,
+          "ratio": 0.2333
+        },
+        "1000-1500₽": {
+          "count": 4,
+          "ratio": 0.1142
+        },
+        "≥1500₽": {
+          "count": 5,
+          "ratio": 0.1285
+        }
+      },
+      "products": []
+    }
+  ]
+}
