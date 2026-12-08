@@ -13,6 +13,8 @@ OUTPUT_FILES = [
     PROJECT_ROOT / "daily-picks" / "latest-picks.json",
 ]
 RUB_TO_CNY = 0.075
+LOGISTICS_CNY_PER_KG = 45
+LOGISTICS_HANDLING_CNY = 6
 
 
 def ozon_url(keyword_ru):
@@ -21,6 +23,23 @@ def ozon_url(keyword_ru):
 
 def cny(value):
     return int(round(float(value) * RUB_TO_CNY))
+
+
+def commission_rate(text):
+    parts = [p.strip() for p in str(text).replace("%", "").replace("—", "-").split("-") if p.strip()]
+    values = []
+    for part in parts:
+        try:
+            values.append(float(part))
+        except ValueError:
+            continue
+    return sum(values) / len(values) / 100 if values else 0.10
+
+
+def logistics_cost_cny(logistics_type):
+    text = str(logistics_type)
+    weight = 0.3 if "轻小件" in text else (1.0 if "中等" in text else 1.5)
+    return round(weight * LOGISTICS_CNY_PER_KG + LOGISTICS_HANDLING_CNY, 1)
 
 
 def season_info(now):
@@ -42,7 +61,7 @@ def build_picks(data, now):
     output = {
         "date": now.strftime("%Y-%m-%d"),
         "updated": now.isoformat(timespec="seconds"),
-        "data_source": "由每日蓝海监控数据自动生成（dashboard/data.json）",
+        "data_source": "每日监控数据自动生成；成本含采购中值、头程物流(45元/kg+6元)、平台佣金中值，均为估算",
         "market_context": {
             "ozon_overview": (
                 f"监控 {summary.get('total_categories', len(ranking))} 个品类，"
@@ -99,16 +118,30 @@ def build_picks(data, now):
         avg_price = metrics.get("avg_price", 500)
         if score >= 10:
             priority = "S 级 · 优先验证"
-            profit = "高（估算）"
         elif score >= 8:
             priority = "A 级 · 值得跟进"
-            profit = "中高（估算）"
         elif score >= 7:
             priority = "B 级 · 小批量测试"
-            profit = "中（估算）"
         else:
             priority = "C 级 · 观察"
-            profit = "低（估算）"
+
+        sale_cny = cny(avg_price)
+        purchase_cost = round((price_min + price_max) / 2, 1)
+        logistics = logistics_cost_cny(intel.get("logistics_type", "轻小件"))
+        commission = round(sale_cny * commission_rate(intel.get("commission", "10-12%")), 1)
+        net_profit = round(sale_cny - purchase_cost - logistics - commission, 1)
+        net_margin = round(net_profit / sale_cny * 100, 1) if sale_cny else 0.0
+
+        if net_profit <= 0:
+            profit = f"亏损（估算 {net_profit} 元）"
+        elif net_margin >= 30:
+            profit = f"高（净利 {net_margin}%）"
+        elif net_margin >= 15:
+            profit = f"中（净利 {net_margin}%）"
+        else:
+            profit = f"低（净利 {net_margin}%）"
+
+        reasoning += f"；扣除采购/物流/佣金后估算净利 {net_profit} 元（{net_margin}%）。"
 
         pick = {
             "rank": idx,
@@ -132,6 +165,11 @@ def build_picks(data, now):
                 "price_range_cny": f"¥{price_min}–{price_max}",
                 "suggested_ozon_price": f"{int(avg_price)}₽",
                 "suggested_ozon_price_cny": f"¥{cny(avg_price)}",
+                "purchase_cost_cny": purchase_cost,
+                "logistics_cost_cny": logistics,
+                "commission_cny": commission,
+                "net_profit_cny": net_profit,
+                "net_margin": net_margin,
                 "profit_estimate": profit,
                 "suppliers_count": "需实地调研",
                 "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
