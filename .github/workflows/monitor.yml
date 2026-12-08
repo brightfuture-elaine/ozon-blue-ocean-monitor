@@ -65,7 +65,6 @@ jobs:
             echo "选品数据已复制到dashboard/daily-picks.json"
           fi
           if [ -f dashboard/latest-analysis.json ]; then
-            cp dashboard/latest-analysis.json dashboard/latest-analysis.json
             echo "分析数据已就绪"
           fi
 
