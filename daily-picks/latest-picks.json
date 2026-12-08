@@ -1,9 +1,9 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T12:33:14",
+  "updated": "2026-12-08T04:38:18",
   "data_source": "由每日蓝海监控数据自动生成（dashboard/data.json）",
   "market_context": {
-    "ozon_overview": "监控 40 个品类，均分 10.03，强烈推荐 37 个",
+    "ozon_overview": "监控 40 个品类，均分 8.24，强烈推荐 35 个",
     "current_season": "冬季旺季",
     "next_season": "下一步：春季换季备货"
   },
@@ -14,52 +14,52 @@
       "url": "",
       "data_points": [
         {
+          "item": "宠物智能-猫喂食器",
+          "growth": "11 分"
+        },
+        {
+          "item": "宠物智能-小型犬喂食器",
+          "growth": "11 分"
+        },
+        {
+          "item": "宠物智能-猫饮水机",
+          "growth": "11 分"
+        },
+        {
           "item": "宠物玩具-互动类",
           "growth": "11 分"
         },
         {
           "item": "厨房工具-调料瓶/罐",
           "growth": "11 分"
-        },
-        {
-          "item": "厨房收纳-迷你沥水架",
-          "growth": "11 分"
-        },
-        {
-          "item": "厨房工具-多功能切菜器",
-          "growth": "11 分"
-        },
-        {
-          "item": "家居智能-自动皂液器",
-          "growth": "11 分"
         }
       ],
-      "insight": "按 7 维评分排序，37 个品类达到强烈推荐线；评分仅代表公开数据推理，决策前请复核实际竞争情况。"
+      "insight": "按 7 维评分排序，35 个品类达到强烈推荐线；评分仅代表公开数据推理，决策前请复核实际竞争情况。"
     }
   ],
   "picks": [
     {
       "rank": 1,
-      "category": "宠物玩具-互动类",
-      "sub_category": "蓝海 · 复购率高 · 轻小件 · 低退货",
-      "keyword_ru": "игрушка для кошек интерактивная",
+      "category": "宠物智能-猫喂食器",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 高增长",
+      "keyword_ru": "автоматическая кормушка для кошек",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论86条；TOP10卖家5家；自营占比4.6%；价格集中度 0.5258；低评分占比 24%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%BE%D1%80%D0%BC%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "互动类",
+        "search_keyword": "猫喂食器",
         "search_url": "",
-        "price_range_cny": "¥14–202",
-        "suggested_ozon_price": "901₽",
-        "suggested_ozon_price_cny": "¥68",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -69,26 +69,26 @@
     },
     {
       "rank": 2,
-      "category": "厨房工具-调料瓶/罐",
-      "sub_category": "蓝海 · 全年刚需 · 轻小件 · 高复购",
-      "keyword_ru": "контейнеры для специй",
+      "category": "宠物智能-小型犬喂食器",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 高增长",
+      "keyword_ru": "автокормушка для собак малых пород",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论15条；TOP10卖家3家；自营占比4.9%；价格集中度 0.4811；低评分占比 25%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B9&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D0%B2%D1%82%D0%BE%D0%BA%D0%BE%D1%80%D0%BC%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%20%D0%BC%D0%B0%D0%BB%D1%8B%D1%85%20%D0%BF%D0%BE%D1%80%D0%BE%D0%B4&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "调料瓶/罐",
+        "search_keyword": "小型犬喂食器",
         "search_url": "",
-        "price_range_cny": "¥15–203",
-        "suggested_ozon_price": "838₽",
-        "suggested_ozon_price_cny": "¥63",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -98,26 +98,26 @@
     },
     {
       "rank": 3,
-      "category": "厨房收纳-迷你沥水架",
-      "sub_category": "刚需 · 全年品 · 轻小件",
-      "keyword_ru": "сушилка для посуды компактная",
+      "category": "宠物智能-猫饮水机",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 智能宠物增217%",
+      "keyword_ru": "поилка для кошек автоматическая",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论26条；TOP10卖家5家；自营占比7.6%；价格集中度 0.478；低评分占比 27%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%81%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%BE%D1%81%D1%83%D0%B4%D1%8B%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BA%D1%82%D0%BD%D0%B0%D1%8F&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BF%D0%BE%D0%B8%D0%BB%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "迷你沥水架",
+        "search_keyword": "猫饮水机",
         "search_url": "",
-        "price_range_cny": "¥10–216",
-        "suggested_ozon_price": "405₽",
-        "suggested_ozon_price_cny": "¥30",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -127,26 +127,26 @@
     },
     {
       "rank": 4,
-      "category": "厨房工具-多功能切菜器",
-      "sub_category": "刚需 · 全年品 · 轻小件 · 痛点解决",
-      "keyword_ru": "многофункциональная терка для овощей",
+      "category": "宠物玩具-互动类",
+      "sub_category": "蓝海 · 复购率高 · 轻小件 · 低退货",
+      "keyword_ru": "игрушка для кошек интерактивная",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论75条；TOP10卖家3家；自营占比1.1%；价格集中度 0.469；低评分占比 27%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%82%D0%B5%D1%80%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BE%D0%B2%D0%BE%D1%89%D0%B5%D0%B9&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BA%D0%BE%D1%88%D0%B5%D0%BA%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "多功能切菜器",
+        "search_keyword": "互动类",
         "search_url": "",
-        "price_range_cny": "¥8–207",
-        "suggested_ozon_price": "928₽",
-        "suggested_ozon_price_cny": "¥70",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -156,26 +156,26 @@
     },
     {
       "rank": 5,
-      "category": "家居智能-自动皂液器",
-      "sub_category": "蓝海 · 全年品 · 轻小件 · 智能家居延伸",
-      "keyword_ru": "дозатор для мыла автоматический",
+      "category": "厨房工具-调料瓶/罐",
+      "sub_category": "蓝海 · 全年刚需 · 轻小件 · 高复购",
+      "keyword_ru": "контейнеры для специй",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论11条；TOP10卖家6家；自营占比3.6%；价格集中度 0.5533；低评分占比 25%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B4%D0%BE%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%8B%D0%BB%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "自动皂液器",
+        "search_keyword": "调料瓶/罐",
         "search_url": "",
-        "price_range_cny": "¥16–199",
-        "suggested_ozon_price": "625₽",
-        "suggested_ozon_price_cny": "¥47",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -185,26 +185,26 @@
     },
     {
       "rank": 6,
-      "category": "车载用品-木质香薰",
-      "sub_category": "刚需 · 全年品 · 轻小件 · 高复购",
-      "keyword_ru": "ароматизатор для авто деревянный",
+      "category": "厨房工具-食物温度计",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 烧烤季热销",
+      "keyword_ru": "термометр для мяса электронный",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论41条；TOP10卖家3家；自营占比6.3%；价格集中度 0.481；低评分占比 29%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D1%80%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%82%D0%B5%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D1%82%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%8F%D1%81%D0%B0%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "木质香薰",
+        "search_keyword": "食物温度计",
         "search_url": "",
-        "price_range_cny": "¥37–269",
-        "suggested_ozon_price": "1171₽",
-        "suggested_ozon_price_cny": "¥88",
+        "price_range_cny": "¥38–225",
+        "suggested_ozon_price": "1500₽",
+        "suggested_ozon_price_cny": "¥112",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -214,26 +214,26 @@
     },
     {
       "rank": 7,
-      "category": "车载夏季-冰丝方向盘套",
-      "sub_category": "季节性 · 旺季5-8月 · 轻小件 · 清凉经济",
-      "keyword_ru": "чехол на руль ледяной",
+      "category": "家居智能-自动皂液器",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 智能家居延伸",
+      "keyword_ru": "дозатор для мыла автоматический",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论86条；TOP10卖家9家；自营占比0.3%；价格集中度 0.45；低评分占比 23%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%87%D0%B5%D1%85%D0%BE%D0%BB%20%D0%BD%D0%B0%20%D1%80%D1%83%D0%BB%D1%8C%20%D0%BB%D0%B5%D0%B4%D1%8F%D0%BD%D0%BE%D0%B9&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B4%D0%BE%D0%B7%D0%B0%D1%82%D0%BE%D1%80%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%8B%D0%BB%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "冰丝方向盘套",
+        "search_keyword": "自动皂液器",
         "search_url": "",
-        "price_range_cny": "¥31–261",
-        "suggested_ozon_price": "1128₽",
-        "suggested_ozon_price_cny": "¥85",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -243,26 +243,26 @@
     },
     {
       "rank": 8,
-      "category": "智能穿戴-儿童定位手表",
-      "sub_category": "蓝海 · 全年品 · 轻小件 · 母婴安全需求",
-      "keyword_ru": "часы детские с GPS трекером",
+      "category": "车载配件-无线充电手机支架",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 高增长",
+      "keyword_ru": "держатель для телефона в авто с зарядкой",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论46条；TOP10卖家6家；自营占比7.9%；价格集中度 0.5391；低评分占比 27%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%87%D0%B0%D1%81%D1%8B%20%D0%B4%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B5%20%D1%81%20GPS%20%D1%82%D1%80%D0%B5%D0%BA%D0%B5%D1%80%D0%BE%D0%BC&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B4%D0%BB%D1%8F%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%20%D0%B2%20%D0%B0%D0%B2%D1%82%D0%BE%20%D1%81%20%D0%B7%D0%B0%D1%80%D1%8F%D0%B4%D0%BA%D0%BE%D0%B9&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "儿童定位手表",
+        "search_keyword": "无线充电手机支架",
         "search_url": "",
-        "price_range_cny": "¥9–153",
-        "suggested_ozon_price": "863₽",
-        "suggested_ozon_price_cny": "¥65",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -272,26 +272,26 @@
     },
     {
       "rank": 9,
-      "category": "智能穿戴-健康智能戒指",
-      "sub_category": "探索 · 全年品 · 轻小件 · 新兴品类",
-      "keyword_ru": "кольцо умное для здоровья",
+      "category": "车载冬季-加热毯",
+      "sub_category": "蓝海 · 旺季10-2月 · 轻小件 · 需提前备货",
+      "keyword_ru": "автоодеяло с подогревом",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家3家；自营占比3.0%；价格集中度 0.4373；低评分占比 24%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%BE%20%D1%83%D0%BC%D0%BD%D0%BE%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8C%D1%8F&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D0%B0%D0%B2%D1%82%D0%BE%D0%BE%D0%B4%D0%B5%D1%8F%D0%BB%D0%BE%20%D1%81%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B3%D1%80%D0%B5%D0%B2%D0%BE%D0%BC&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "健康智能戒指",
+        "search_keyword": "加热毯",
         "search_url": "",
-        "price_range_cny": "¥10–122",
-        "suggested_ozon_price": "641₽",
-        "suggested_ozon_price_cny": "¥48",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -301,26 +301,26 @@
     },
     {
       "rank": 10,
-      "category": "园艺工具-修剪剪刀",
-      "sub_category": "蓝海 · 旺季5-9月 · 轻小件 · 达恰刚需",
-      "keyword_ru": "садовые ножницы",
+      "category": "智能穿戴-健身手环",
+      "sub_category": "蓝海 · 全年品 · 轻小件 · 供给缺口>45%",
+      "keyword_ru": "умный браслет фитнес",
       "priority": "S 级 · 优先验证",
-      "reasoning": "蓝海评分 11 分；TOP10平均评论68条；TOP10卖家5家；自营占比0.4%；价格集中度 0.4753；低评分占比 29%。",
-      "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%81%D0%B0%D0%B4%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BD%D0%BE%D0%B6%D0%BD%D0%B8%D1%86%D1%8B&sorting=rating",
+      "reasoning": "蓝海评分 11 分；TOP10平均评论25条；TOP10卖家4家；自营占比3.0%；价格集中度 0.45；低评分占比 25%。",
+      "ozon_search_url": "https://www.ozon.ru/search/?text=%D1%83%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%80%D0%B0%D1%81%D0%BB%D0%B5%D1%82%20%D1%84%D0%B8%D1%82%D0%BD%D0%B5%D1%81&sorting=rating",
       "market_data": {
         "sales_growth": "稳定增长",
-        "season": "冬季旺季",
-        "competition_level": "mid",
+        "season": "全年品",
+        "competition_level": "low",
         "commission": "10-12%",
         "logistics_type": "轻小件"
       },
       "sourcing": {
         "platform": "1688",
-        "search_keyword": "修剪剪刀",
+        "search_keyword": "健身手环",
         "search_url": "",
-        "price_range_cny": "¥15–164",
-        "suggested_ozon_price": "798₽",
-        "suggested_ozon_price_cny": "¥60",
+        "price_range_cny": "¥15–90",
+        "suggested_ozon_price": "500₽",
+        "suggested_ozon_price_cny": "¥38",
         "profit_estimate": "高（估算）",
         "suppliers_count": "需实地调研",
         "quality_tips": "优先轻小件；核对 EAC / 安全认证；控制头程重量后再决定备货量。",
@@ -331,15 +331,9 @@
   ],
   "red_ocean_warning": [
     {
-      "category": "3C电子-无线耳机（红海对照）",
-      "keyword_ru": "наушники беспроводные",
-      "reason": "蓝海评分仅 4.0 分，竞争或自营占比偏高",
-      "verdict": "不推荐入场"
-    },
-    {
       "category": "3C配件-手机壳（红海对照）",
       "keyword_ru": "чехол для телефона",
-      "reason": "蓝海评分仅 3.0 分，竞争或自营占比偏高",
+      "reason": "蓝海评分仅 2.5 分，竞争或自营占比偏高",
       "verdict": "不推荐入场"
     },
     {
@@ -347,33 +341,39 @@
       "keyword_ru": "зимняя одежда для собак",
       "reason": "蓝海评分仅 2.5 分，竞争或自营占比偏高",
       "verdict": "不推荐入场"
+    },
+    {
+      "category": "3C电子-无线耳机（红海对照）",
+      "keyword_ru": "наушники беспроводные",
+      "reason": "蓝海评分仅 2.5 分，竞争或自营占比偏高",
+      "verdict": "不推荐入场"
     }
   ],
   "action_items": [
     {
       "priority": "high",
+      "action": "验证「宠物智能-猫喂食器」：查 Ozon 前 20 名评论与价格带",
+      "detail": "参考采购价 ¥15–90，建议售价 500₽"
+    },
+    {
+      "priority": "high",
+      "action": "验证「宠物智能-小型犬喂食器」：查 Ozon 前 20 名评论与价格带",
+      "detail": "参考采购价 ¥15–90，建议售价 500₽"
+    },
+    {
+      "priority": "high",
+      "action": "验证「宠物智能-猫饮水机」：查 Ozon 前 20 名评论与价格带",
+      "detail": "参考采购价 ¥15–90，建议售价 500₽"
+    },
+    {
+      "priority": "mid",
       "action": "验证「宠物玩具-互动类」：查 Ozon 前 20 名评论与价格带",
-      "detail": "参考采购价 ¥14–202，建议售价 901₽"
+      "detail": "参考采购价 ¥15–90，建议售价 500₽"
     },
     {
-      "priority": "high",
+      "priority": "mid",
       "action": "验证「厨房工具-调料瓶/罐」：查 Ozon 前 20 名评论与价格带",
-      "detail": "参考采购价 ¥15–203，建议售价 838₽"
-    },
-    {
-      "priority": "high",
-      "action": "验证「厨房收纳-迷你沥水架」：查 Ozon 前 20 名评论与价格带",
-      "detail": "参考采购价 ¥10–216，建议售价 405₽"
-    },
-    {
-      "priority": "mid",
-      "action": "验证「厨房工具-多功能切菜器」：查 Ozon 前 20 名评论与价格带",
-      "detail": "参考采购价 ¥8–207，建议售价 928₽"
-    },
-    {
-      "priority": "mid",
-      "action": "验证「家居智能-自动皂液器」：查 Ozon 前 20 名评论与价格带",
-      "detail": "参考采购价 ¥16–199，建议售价 625₽"
+      "detail": "参考采购价 ¥15–90，建议售价 500₽"
     }
   ],
   "upcoming_alerts": [
