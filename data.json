@@ -1,0 +1,2499 @@
+{
+  "timestamp": "2026-12-12T11:34:34.179008",
+  "ranking": [
+    {
+      "category": "宠物智能-猫喂食器",
+      "keyword_ru": "умная кормушка для кошек",
+      "keyword_en": "smart cat feeder",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "高增长"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 高增长"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "宠物智能-小型犬喂食器",
+      "keyword_ru": "умная кормушка для маленьких собак",
+      "keyword_en": "smart small dog feeder",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "高增长"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 高增长"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "宠物智能-猫饮水机",
+      "keyword_ru": "поилка для кошек автоматическая",
+      "keyword_en": "automatic cat water fountain",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "智能宠物增217%"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 智能宠物增217%"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "宠物玩具-互动类",
+      "keyword_ru": "игрушка для кошек интерактивная",
+      "keyword_en": "interactive cat toy",
+      "tags": [
+        "蓝海",
+        "复购率高",
+        "轻小件",
+        "低退货"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 复购率高, 轻小件, 低退货"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "厨房工具-调料瓶/罐",
+      "keyword_ru": "контейнеры для специй",
+      "keyword_en": "spice containers",
+      "tags": [
+        "蓝海",
+        "全年刚需",
+        "轻小件",
+        "高复购"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年刚需, 轻小件, 高复购"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "厨房工具-食物温度计",
+      "keyword_ru": "термометр для мяса электронный",
+      "keyword_en": "electronic meat thermometer",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "烧烤季热销"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 烧烤季热销"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 1500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 500,
+        "price_max": 3000
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "家居智能-自动皂液器",
+      "keyword_ru": "дозатор для мыла автоматический",
+      "keyword_en": "automatic soap dispenser",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "智能家居延伸"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 智能家居延伸"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "车载配件-无线充电手机支架",
+      "keyword_ru": "держатель для телефона в авто с зарядкой",
+      "keyword_en": "car phone holder wireless charging",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "高增长"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 高增长"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "车载冬季-加热毯",
+      "keyword_ru": "автоодеяло с подогревом",
+      "keyword_en": "car heated blanket",
+      "tags": [
+        "蓝海",
+        "旺季10-2月",
+        "轻小件",
+        "需提前备货"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 旺季10-2月, 轻小件, 需提前备货"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "智能穿戴-健身手环",
+      "keyword_ru": "умный браслет фитнес",
+      "keyword_en": "fitness smart bracelet",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "供给缺口>45%"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 供给缺口>45%"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "智能穿戴-儿童定位手表",
+      "keyword_ru": "часы детские с GPS трекером",
+      "keyword_en": "kids GPS tracker watch",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "母婴安全需求"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 母婴安全需求"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "园艺工具-修剪剪刀",
+      "keyword_ru": "садовые ножницы",
+      "keyword_en": "pruning shears",
+      "tags": [
+        "蓝海",
+        "旺季5-9月",
+        "轻小件",
+        "达恰刚需"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 旺季5-9月, 轻小件, 达恰刚需"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "园艺工具-迷你套装",
+      "keyword_ru": "набор инструментов для сада мини",
+      "keyword_en": "mini garden tools set",
+      "tags": [
+        "蓝海",
+        "旺季4-9月",
+        "轻小件",
+        "达恰刚需"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 旺季4-9月, 轻小件, 达恰刚需"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "园艺智能-植物生长灯",
+      "keyword_ru": "светильник для растений LED",
+      "keyword_en": "LED plant grow light",
+      "tags": [
+        "蓝海",
+        "旺季2-4月(备货)",
+        "轻小件",
+        "智能家居延伸"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 旺季2-4月(备货), 轻小件, 智能家居延伸"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "益智玩具-磁力片",
+      "keyword_ru": "магнитные блоки для детей",
+      "keyword_en": "magnetic building blocks",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "低佣金5-8%",
+        "高复购"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 低佣金5-8%, 高复购"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "教育用品-书法套装",
+      "keyword_ru": "набор для каллиграфии",
+      "keyword_en": "calligraphy set",
+      "tags": [
+        "蓝海",
+        "全年品",
+        "轻小件",
+        "政策红利"
+      ],
+      "total_score": 11,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 22.22,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果200个",
+        "avg_reviews": 2,
+        "avg_reviews_detail": "TOP10平均评论25条",
+        "seller_count": 2,
+        "seller_count_detail": "TOP10卖家4家",
+        "ozon_self": 1,
+        "ozon_self_detail": "自营占比3.0%",
+        "price_concentration": 2,
+        "price_concentration_detail": "价格集中度0.45",
+        "rating_variance": 1,
+        "rating_variance_detail": "低评分占比25.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年品, 轻小件, 政策红利"
+      },
+      "metrics": {
+        "total_search_results": 200,
+        "avg_price": 500,
+        "avg_reviews": 15.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 8,
+        "ozon_self_ratio": 0.03,
+        "price_concentration": 0.45,
+        "low_rating_ratio": 0.25,
+        "top10_avg_reviews": 25,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 4,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "low",
+        "sales_growth": "稳定增长",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "宠物清洁-猫砂盆支架",
+      "keyword_ru": "держатель для туалета кошки",
+      "keyword_en": "cat litter box holder",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "低退货"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 轻小件, 低退货"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "宠物清洁-除毛工具",
+      "keyword_ru": "щетка для удаления шерсти",
+      "keyword_en": "pet hair removal brush",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "换毛季高需求"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 轻小件, 换毛季高需求"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "家居收纳-冰箱收纳盒",
+      "keyword_ru": "органайзер для холодильника",
+      "keyword_en": "fridge organizer",
+      "tags": [
+        "蓝海",
+        "全年刚需",
+        "轻小件",
+        "高复购"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 蓝海, 全年刚需, 轻小件, 高复购"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件（注意体积）",
+        "sources": [
+          "邦阅网",
+          "知乎Ozon选品指南"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "厨房收纳-迷你沥水架",
+      "keyword_ru": "сушилка для посуды компактная",
+      "keyword_en": "compact dish drying rack",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 轻小件"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "厨房工具-多功能切菜器",
+      "keyword_ru": "многофункциональная терка для овощей",
+      "keyword_en": "multifunction vegetable grater",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "痛点解决"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 轻小件, 痛点解决"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "车载用品-木质香薰",
+      "keyword_ru": "ароматизатор для авто деревянный",
+      "keyword_en": "wooden car air freshener",
+      "tags": [
+        "刚需",
+        "全年品",
+        "轻小件",
+        "高复购"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 轻小件, 高复购"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "车载夏季-冰丝方向盘套",
+      "keyword_ru": "чехол на руль ледяной",
+      "keyword_en": "ice silk steering wheel cover",
+      "tags": [
+        "季节性",
+        "旺季5-8月",
+        "轻小件",
+        "清凉经济"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季5-8月, 轻小件, 清凉经济"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "智能穿戴-健康智能戒指",
+      "keyword_ru": "кольцо умное для здоровья",
+      "keyword_en": "smart health ring",
+      "tags": [
+        "探索",
+        "全年品",
+        "轻小件",
+        "新兴品类"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 探索, 全年品, 轻小件, 新兴品类"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "探索中",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "园艺装饰-太阳能户外灯",
+      "keyword_ru": "фонарь солнечный для сада",
+      "keyword_en": "solar garden lantern",
+      "tags": [
+        "刚需",
+        "旺季5-9月",
+        "轻小件",
+        "达恰装饰"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 刚需, 旺季5-9月, 轻小件, 达恰装饰"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "户外休闲-便携吊床",
+      "keyword_ru": "гамак портативный",
+      "keyword_en": "portable hammock",
+      "tags": [
+        "季节性",
+        "旺季6-8月",
+        "轻小件",
+        "度假季"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季6-8月, 轻小件, 度假季"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "益智玩具-科学实验套装",
+      "keyword_ru": "набор научных экспериментов для детей",
+      "keyword_en": "kids science experiment kit",
+      "tags": [
+        "探索",
+        "全年品",
+        "轻小件",
+        "教育蓝海"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 探索, 全年品, 轻小件, 教育蓝海"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "探索中",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "益智玩具-木质拼装",
+      "keyword_ru": "конструктор деревянный",
+      "keyword_en": "wooden building blocks",
+      "tags": [
+        "探索",
+        "全年品",
+        "轻小件",
+        "低佣金",
+        "环保趋势"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 探索, 全年品, 轻小件, 低佣金, 环保趋势"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "探索中",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "夏季刚需-驱蚊手环/便携驱蚊器",
+      "keyword_ru": "репеллент от комаров портативный",
+      "keyword_en": "portable mosquito repellent",
+      "tags": [
+        "季节性",
+        "旺季6-8月",
+        "轻小件",
+        "当前窗口"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季6-8月, 轻小件, 当前窗口"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "夏季刚需-便携USB小风扇",
+      "keyword_ru": "веер USB портативный",
+      "keyword_en": "portable USB fan",
+      "tags": [
+        "季节性",
+        "旺季6-8月",
+        "轻小件",
+        "当前窗口",
+        "成本¥15卖¥80-120"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季6-8月, 轻小件, 当前窗口, 成本¥15卖¥80-120"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "夏季刚需-防晒渔夫帽",
+      "keyword_ru": "солнцезащитная шапка рыбака",
+      "keyword_en": "sun protection fishing hat",
+      "tags": [
+        "季节性",
+        "旺季5-8月",
+        "轻小件",
+        "户外钓鱼季"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季5-8月, 轻小件, 户外钓鱼季"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "冬季保暖-暖手宝",
+      "keyword_ru": "портативный обогреватель для рук",
+      "keyword_en": "portable hand warmer",
+      "tags": [
+        "季节性",
+        "旺季10-2月",
+        "轻小件",
+        "需提前备货"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季10-2月, 轻小件, 需提前备货"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "冬季保暖-加热手套",
+      "keyword_ru": "перчатки с подогревом USB",
+      "keyword_en": "USB heated gloves",
+      "tags": [
+        "季节性",
+        "旺季10-2月",
+        "轻小件",
+        "需提前备货"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季10-2月, 轻小件, 需提前备货"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "节日礼品-香薰蜡烛礼盒",
+      "keyword_ru": "свеча ароматическая в подарке",
+      "keyword_en": "scented candle gift set",
+      "tags": [
+        "季节性",
+        "2月/3月/12月",
+        "轻小件",
+        "冲动消费高"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 2月/3月/12月, 轻小件, 冲动消费高"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "节日装饰-新年LED灯串",
+      "keyword_ru": "гирлянда новогодняя LED",
+      "keyword_en": "LED Christmas string lights",
+      "tags": [
+        "季节性",
+        "旺季11-12月",
+        "轻小件",
+        "全年利润30-40%来自此阶段"
+      ],
+      "total_score": 7.0,
+      "recommendation": "🔥 强烈推荐入场",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 1,
+        "rFBS_fitness_detail": "标签: 季节性, 旺季11-12月, 轻小件, 全年利润30-40%来自此阶段"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "未知",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "行业推断"
+        ],
+        "data_confidence": "行业保守估计"
+      }
+    },
+    {
+      "category": "浴室收纳-折叠置物架",
+      "keyword_ru": "полка складная для ванной",
+      "keyword_en": "foldable bathroom shelf",
+      "tags": [
+        "刚需",
+        "全年品",
+        "中等体积",
+        "高复购"
+      ],
+      "total_score": 6.5,
+      "recommendation": "🌊 有条件入场（需差异化）",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 0.5,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 中等体积, 高复购"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "中等体积",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "车载收纳-后备箱整理箱",
+      "keyword_ru": "органайзер для багажника авто",
+      "keyword_en": "car trunk organizer",
+      "tags": [
+        "刚需",
+        "全年品",
+        "中等体积",
+        "高增长"
+      ],
+      "total_score": 6.5,
+      "recommendation": "🌊 有条件入场（需差异化）",
+      "blue_ocean_index": 41.38,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果1200个",
+        "avg_reviews": 1,
+        "avg_reviews_detail": "TOP10平均评论200条",
+        "seller_count": 1,
+        "seller_count_detail": "TOP10卖家14家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比12.0%",
+        "price_concentration": 1,
+        "price_concentration_detail": "价格集中度0.30",
+        "rating_variance": 0.5,
+        "rating_variance_detail": "低评分占比18.0%",
+        "rFBS_fitness": 0.5,
+        "rFBS_fitness_detail": "标签: 刚需, 全年品, 中等体积, 高增长"
+      },
+      "metrics": {
+        "total_search_results": 1200,
+        "avg_price": 500,
+        "avg_reviews": 120.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 28,
+        "ozon_self_ratio": 0.12,
+        "price_concentration": 0.3,
+        "low_rating_ratio": 0.18,
+        "top10_avg_reviews": 200,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 14,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "mid",
+        "sales_growth": "稳定刚需",
+        "season": "全年品",
+        "commission": "10-12%",
+        "logistics_type": "中等体积",
+        "sources": [
+          "基于标签推断"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "3C配件-手机壳（红海对照）",
+      "keyword_ru": "чехол для телефона",
+      "keyword_en": "phone case",
+      "tags": [
+        "红海对照",
+        "超饱和",
+        "不入场"
+      ],
+      "total_score": 2.5,
+      "recommendation": "❌ 建议放弃",
+      "blue_ocean_index": 81.97,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果5000个",
+        "avg_reviews": 0,
+        "avg_reviews_detail": "TOP10平均评论800条",
+        "seller_count": 0,
+        "seller_count_detail": "TOP10卖家30家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比25.0%",
+        "price_concentration": 0,
+        "price_concentration_detail": "价格集中度0.15",
+        "rating_variance": 0,
+        "rating_variance_detail": "低评分占比8.0%",
+        "rFBS_fitness": 0,
+        "rFBS_fitness_detail": "标签: 红海对照, 超饱和, 不入场"
+      },
+      "metrics": {
+        "total_search_results": 5000,
+        "avg_price": 500,
+        "avg_reviews": 480.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 60,
+        "ozon_self_ratio": 0.25,
+        "price_concentration": 0.15,
+        "low_rating_ratio": 0.08,
+        "top10_avg_reviews": 800,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 30,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "extreme",
+        "sales_growth": "无增长空间",
+        "season": "全年品",
+        "commission": "10-15%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "多源验证"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "宠物服饰-犬冬装（红海对照）",
+      "keyword_ru": "зимняя одежда для собак",
+      "keyword_en": "winter dog clothes",
+      "tags": [
+        "红海对照",
+        "退货率高",
+        "不入场"
+      ],
+      "total_score": 2.5,
+      "recommendation": "❌ 建议放弃",
+      "blue_ocean_index": 81.97,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果5000个",
+        "avg_reviews": 0,
+        "avg_reviews_detail": "TOP10平均评论800条",
+        "seller_count": 0,
+        "seller_count_detail": "TOP10卖家30家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比25.0%",
+        "price_concentration": 0,
+        "price_concentration_detail": "价格集中度0.15",
+        "rating_variance": 0,
+        "rating_variance_detail": "低评分占比8.0%",
+        "rFBS_fitness": 0,
+        "rFBS_fitness_detail": "标签: 红海对照, 退货率高, 不入场"
+      },
+      "metrics": {
+        "total_search_results": 5000,
+        "avg_price": 500,
+        "avg_reviews": 480.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 60,
+        "ozon_self_ratio": 0.25,
+        "price_concentration": 0.15,
+        "low_rating_ratio": 0.08,
+        "top10_avg_reviews": 800,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 30,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "extreme",
+        "sales_growth": "无增长空间",
+        "season": "全年品",
+        "commission": "10-15%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "多源验证"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    },
+    {
+      "category": "3C电子-无线耳机（红海对照）",
+      "keyword_ru": "наушники беспроводные",
+      "keyword_en": "wireless earphones",
+      "tags": [
+        "红海对照",
+        "超饱和",
+        "不入场"
+      ],
+      "total_score": 2.5,
+      "recommendation": "❌ 建议放弃",
+      "blue_ocean_index": 81.97,
+      "dimensions": {
+        "search_volume": 2,
+        "search_volume_detail": "搜索结果5000个",
+        "avg_reviews": 0,
+        "avg_reviews_detail": "TOP10平均评论800条",
+        "seller_count": 0,
+        "seller_count_detail": "TOP10卖家30家",
+        "ozon_self": 0.5,
+        "ozon_self_detail": "自营占比25.0%",
+        "price_concentration": 0,
+        "price_concentration_detail": "价格集中度0.15",
+        "rating_variance": 0,
+        "rating_variance_detail": "低评分占比8.0%",
+        "rFBS_fitness": 0,
+        "rFBS_fitness_detail": "标签: 红海对照, 超饱和, 不入场"
+      },
+      "metrics": {
+        "total_search_results": 5000,
+        "avg_price": 500,
+        "avg_reviews": 480.0,
+        "avg_rating": 4.4,
+        "unique_sellers": 60,
+        "ozon_self_ratio": 0.25,
+        "price_concentration": 0.15,
+        "low_rating_ratio": 0.08,
+        "top10_avg_reviews": 800,
+        "top10_avg_rating": 4.3,
+        "top10_seller_count": 30,
+        "price_min": 200,
+        "price_max": 1200
+      },
+      "market_intel": {
+        "competition_level": "extreme",
+        "sales_growth": "无增长空间",
+        "season": "全年品",
+        "commission": "10-15%",
+        "logistics_type": "轻小件",
+        "sources": [
+          "多源验证"
+        ],
+        "data_confidence": "基于公开报告推理"
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "宠物智能-猫喂食器",
+      "message": "「宠物智能-猫喂食器」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "宠物智能-小型犬喂食器",
+      "message": "「宠物智能-小型犬喂食器」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "宠物智能-猫饮水机",
+      "message": "「宠物智能-猫饮水机」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "宠物玩具-互动类",
+      "message": "「宠物玩具-互动类」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "厨房工具-调料瓶/罐",
+      "message": "「厨房工具-调料瓶/罐」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "厨房工具-食物温度计",
+      "message": "「厨房工具-食物温度计」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "家居智能-自动皂液器",
+      "message": "「家居智能-自动皂液器」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "车载配件-无线充电手机支架",
+      "message": "「车载配件-无线充电手机支架」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "车载冬季-加热毯",
+      "message": "「车载冬季-加热毯」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "智能穿戴-健身手环",
+      "message": "「智能穿戴-健身手环」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "智能穿戴-儿童定位手表",
+      "message": "「智能穿戴-儿童定位手表」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "园艺工具-修剪剪刀",
+      "message": "「园艺工具-修剪剪刀」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "园艺工具-迷你套装",
+      "message": "「园艺工具-迷你套装」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "园艺智能-植物生长灯",
+      "message": "「园艺智能-植物生长灯」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "益智玩具-磁力片",
+      "message": "「益智玩具-磁力片」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "教育用品-书法套装",
+      "message": "「教育用品-书法套装」蓝海评分11分，强烈推荐入场！",
+      "score": 11,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "宠物清洁-猫砂盆支架",
+      "message": "「宠物清洁-猫砂盆支架」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "宠物清洁-除毛工具",
+      "message": "「宠物清洁-除毛工具」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "家居收纳-冰箱收纳盒",
+      "message": "「家居收纳-冰箱收纳盒」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "厨房收纳-迷你沥水架",
+      "message": "「厨房收纳-迷你沥水架」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "厨房工具-多功能切菜器",
+      "message": "「厨房工具-多功能切菜器」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "车载用品-木质香薰",
+      "message": "「车载用品-木质香薰」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "车载夏季-冰丝方向盘套",
+      "message": "「车载夏季-冰丝方向盘套」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "智能穿戴-健康智能戒指",
+      "message": "「智能穿戴-健康智能戒指」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "园艺装饰-太阳能户外灯",
+      "message": "「园艺装饰-太阳能户外灯」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "户外休闲-便携吊床",
+      "message": "「户外休闲-便携吊床」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "益智玩具-科学实验套装",
+      "message": "「益智玩具-科学实验套装」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "益智玩具-木质拼装",
+      "message": "「益智玩具-木质拼装」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "夏季刚需-驱蚊手环/便携驱蚊器",
+      "message": "「夏季刚需-驱蚊手环/便携驱蚊器」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "夏季刚需-便携USB小风扇",
+      "message": "「夏季刚需-便携USB小风扇」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "夏季刚需-防晒渔夫帽",
+      "message": "「夏季刚需-防晒渔夫帽」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "冬季保暖-暖手宝",
+      "message": "「冬季保暖-暖手宝」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "冬季保暖-加热手套",
+      "message": "「冬季保暖-加热手套」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "节日礼品-香薰蜡烛礼盒",
+      "message": "「节日礼品-香薰蜡烛礼盒」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    },
+    {
+      "type": "🟢 新蓝海发现",
+      "category": "节日装饰-新年LED灯串",
+      "message": "「节日装饰-新年LED灯串」蓝海评分7.0分，强烈推荐入场！",
+      "score": 7.0,
+      "priority": "high"
+    }
+  ],
+  "summary": {
+    "total_categories": 40,
+    "strong_recommend": 35,
+    "conditional": 2,
+    "avoid": 3,
+    "avg_score": 8.24
+  }
+}
